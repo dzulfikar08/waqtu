@@ -47,9 +47,9 @@ mas.file_system_synchronized_groups << waqtu_group
 mas.file_system_synchronized_groups << shared_group
 mas.package_product_dependencies << adhan_dep
 
-CAL_DESC_FULL = "Waqtu creates daily prayer blocks in your calendar so Outlook and Teams show you as busy during prayer times. Full access is required to add and remove these events."
-CAL_DESC = "Waqtu creates daily prayer blocks in your calendar so Outlook and Teams show you as busy during prayer times."
-LOC_DESC = "Waqtu needs your location to calculate accurate prayer times."
+CAL_DESC_FULL = "JoyoSukmo creates daily prayer blocks in your calendar so Outlook and Teams show you as busy during prayer times. Full access is required to add and remove these events."
+CAL_DESC = "JoyoSukmo creates daily prayer blocks in your calendar so Outlook and Teams show you as busy during prayer times."
+LOC_DESC = "JoyoSukmo needs your location to calculate accurate prayer times."
 
 mas.build_configurations.each do |c|
   c.build_settings['ASSETCATALOG_COMPILER_APPICON_NAME'] = 'AppIcon'
@@ -61,7 +61,7 @@ mas.build_configurations.each do |c|
   c.build_settings['CURRENT_PROJECT_VERSION'] = '28'
   c.build_settings['MARKETING_VERSION'] = '1.9.0'
   c.build_settings['GENERATE_INFOPLIST_FILE'] = 'YES'
-  c.build_settings['INFOPLIST_KEY_CFBundleDisplayName'] = 'Waqtu'
+  c.build_settings['INFOPLIST_KEY_CFBundleDisplayName'] = 'JoyoSukmo'
   c.build_settings['INFOPLIST_KEY_LSUIElement'] = 'YES'
   c.build_settings['INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription'] = CAL_DESC_FULL
   c.build_settings['INFOPLIST_KEY_NSCalendarsUsageDescription'] = CAL_DESC

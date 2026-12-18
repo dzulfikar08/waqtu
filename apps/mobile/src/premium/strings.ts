@@ -1,14 +1,14 @@
 /** Copy for Waqtu Premium. Spread into the app locales as the `premium` key. */
 export const premiumId = {
-  settingsTitle: "Waqtu Premium",
+  settingsTitle: "JoyoSukmo Premium",
   settingsFree: "Gratis · lihat Premium",
   settingsActive: "Aktif · kelola langganan",
-  title: "Waqtu Premium",
+  title: "JoyoSukmo Premium",
   intro:
-    "Waqtu Premium adalah satu langganan untuk semua perangkatmu, termasuk aplikasi Waqtu untuk Mac. Fitur inti tetap gratis, selamanya. Premium membuka fitur tambahan dan membantu Waqtu terus dikembangkan.",
+    "JoyoSukmo Premium adalah satu langganan untuk semua perangkatmu, termasuk aplikasi JoyoSukmo untuk Mac. Fitur inti tetap gratis, selamanya. Premium membuka fitur tambahan dan membantu JoyoSukmo terus dikembangkan.",
   unlocksTitle: "Yang dibuka Premium",
   unlocks: {
-    sync: "Sinkron di semua perangkat lewat akun Waqtu, termasuk aplikasi Mac",
+    sync: "Sinkron di semua perangkat lewat akun JoyoSukmo, termasuk aplikasi Mac",
     ramadhan: "Pelacak Ramadhan: rencana khatam, qadha puasa dan fidyah, zakat fitrah",
     circles: "Lingkaran: bergabung dan berbagi renungan serta pesan suara di halaqah kecil anonim",
   },
@@ -33,7 +33,7 @@ export const premiumId = {
   storeGoogle: "Google Play",
   privacy: "Kebijakan privasi",
   termsLink: "Syarat layanan",
-  statusFree: "Kamu memakai Waqtu gratis.",
+  statusFree: "Kamu memakai JoyoSukmo gratis.",
   statusActive: "Premium aktif.",
   statusActiveUntil: "Premium aktif sampai {{date}}.",
   statusLapsed: "Premium berakhir pada {{date}}.",
@@ -46,25 +46,25 @@ export const premiumId = {
   restored: "Pembelian dipulihkan. Premium aktif.",
   nothingToRestore: "Tidak ada langganan Premium di akun toko ini.",
   alreadyOwned: "Kamu sudah berlangganan. Coba Pulihkan pembelian.",
-  linkedElsewhere: "Langganan ini sudah terhubung ke akun Waqtu lain.",
+  linkedElsewhere: "Langganan ini sudah terhubung ke akun JoyoSukmo lain.",
   invalidReceipt:
     "Pembelian tidak bisa diverifikasi. Kamu tidak ditagih dua kali; coba Pulihkan pembelian.",
   failed: "Pembelian belum berhasil. Coba lagi sebentar lagi.",
   locked: "Fitur Premium",
-  lockedBody: "Fitur ini ada di Waqtu Premium.",
+  lockedBody: "Fitur ini ada di JoyoSukmo Premium.",
   see: "Lihat Premium",
 };
 
 export const premiumEn: typeof premiumId = {
-  settingsTitle: "Waqtu Premium",
+  settingsTitle: "JoyoSukmo Premium",
   settingsFree: "Free · see Premium",
   settingsActive: "Active · manage subscription",
-  title: "Waqtu Premium",
+  title: "JoyoSukmo Premium",
   intro:
-    "Waqtu Premium is one subscription for all your devices, including the Waqtu Mac app. The core stays free, forever. Premium unlocks extra features and helps keep Waqtu going.",
+    "JoyoSukmo Premium is one subscription for all your devices, including the JoyoSukmo Mac app. The core stays free, forever. Premium unlocks extra features and helps keep JoyoSukmo going.",
   unlocksTitle: "What Premium unlocks",
   unlocks: {
-    sync: "Sync across all your devices through your Waqtu account, including the Mac app",
+    sync: "Sync across all your devices through your JoyoSukmo account, including the Mac app",
     ramadhan: "Ramadhan trackers: khatam planner, qadha fasts and fidyah, zakat fitrah",
     circles: "Circles: join small anonymous halaqah groups and share reflections and voice notes",
   },
@@ -90,7 +90,7 @@ export const premiumEn: typeof premiumId = {
   storeGoogle: "Google Play",
   privacy: "Privacy policy",
   termsLink: "Terms of service",
-  statusFree: "You are using Waqtu for free.",
+  statusFree: "You are using JoyoSukmo for free.",
   statusActive: "Premium is active.",
   statusActiveUntil: "Premium is active until {{date}}.",
   statusLapsed: "Premium ended on {{date}}.",
@@ -103,11 +103,11 @@ export const premiumEn: typeof premiumId = {
   restored: "Purchases restored. Premium is active.",
   nothingToRestore: "No Premium subscription found for this store account.",
   alreadyOwned: "You are already subscribed. Try Restore purchases.",
-  linkedElsewhere: "This subscription is already linked to another Waqtu account.",
+  linkedElsewhere: "This subscription is already linked to another JoyoSukmo account.",
   invalidReceipt:
     "The purchase could not be verified. You will not be charged twice; try Restore purchases.",
   failed: "The purchase did not go through. Please try again shortly.",
   locked: "Premium feature",
-  lockedBody: "This feature is part of Waqtu Premium.",
+  lockedBody: "This feature is part of JoyoSukmo Premium.",
   see: "See Premium",
 };

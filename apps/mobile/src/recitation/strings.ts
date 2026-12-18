@@ -110,7 +110,7 @@ export const recitationEn: Widen<typeof recitationId> = {
 
 export const aboutId = {
   row: "Tentang & lisensi",
-  title: "Tentang Waqtu",
+  title: "Tentang JoyoSukmo",
   version: "Versi {{version}}",
   licences: "Lisensi",
   quran:
@@ -131,7 +131,7 @@ export const aboutId = {
 
 export const aboutEn: Widen<typeof aboutId> = {
   row: "About & licences",
-  title: "About Waqtu",
+  title: "About JoyoSukmo",
   version: "Version {{version}}",
   licences: "Licences",
   quran:

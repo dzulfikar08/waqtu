@@ -51,7 +51,7 @@ struct AccountSettingsTab: View {
 
     private var signInSection: some View {
         Section {
-            Text("Sign in to sync your prayer checklist and prayer settings with Waqtu on your iPhone, and to use the Waqtu Premium you subscribed to there. Your location is never uploaded.")
+            Text("Sign in to sync your prayer checklist and prayer settings with JoyoSukmo on your iPhone, and to use the JoyoSukmo Premium you subscribed to there. Your location is never uploaded.")
                 .font(.caption)
                 .foregroundColor(.waqtuMuted)
             // Native Sign in with Apple needs the entitlement, which Apple grants to Mac App Store
@@ -96,7 +96,7 @@ struct AccountSettingsTab: View {
                     .foregroundColor(.red.opacity(0.85))
             }
         } header: {
-            Text("Waqtu account")
+            Text("JoyoSukmo account")
         }
     }
 
@@ -155,7 +155,7 @@ struct AccountSettingsTab: View {
                 Image(systemName: "person.crop.circle.fill")
                     .foregroundColor(.waqtuPrimary)
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(user.name?.isEmpty == false ? (user.name ?? "") : String(localized: "Waqtu account"))
+                    Text(user.name?.isEmpty == false ? (user.name ?? "") : String(localized: "JoyoSukmo account"))
                         .font(.system(size: 13, weight: .medium))
                         .foregroundColor(.waqtuText)
                     if let email = user.email, !email.isEmpty {
@@ -170,7 +170,7 @@ struct AccountSettingsTab: View {
                 }
             }
         } header: {
-            Text("Waqtu account")
+            Text("JoyoSukmo account")
         }
 
         Section {
@@ -200,7 +200,7 @@ struct AccountSettingsTab: View {
                     if !on { confirmingCloudDelete = true }
                 }
             ))
-            Text("Off by default: your muhasabah notes stay on this Mac. When you turn this on they are stored on Waqtu's servers, tied to your account, so they sync with your iPhone. Only you can read them.")
+            Text("Off by default: your muhasabah notes stay on this Mac. When you turn this on they are stored on JoyoSukmo's servers, tied to your account, so they sync with your iPhone. Only you can read them.")
                 .font(.caption)
                 .foregroundColor(.waqtuMuted)
             if muhasabah.isEnabled {
@@ -221,7 +221,7 @@ struct AccountSettingsTab: View {
         } header: {
             Text("Muhasabah")
         }
-        .confirmationDialog("Delete the muhasabah copy on Waqtu's servers?", isPresented: $confirmingCloudDelete) {
+        .confirmationDialog("Delete the muhasabah copy on JoyoSukmo's servers?", isPresented: $confirmingCloudDelete) {
             Button("Delete cloud copy", role: .destructive) {
                 Task { @MainActor in
                     let deleted = await muhasabah.deleteCloudCopy()
@@ -235,11 +235,11 @@ struct AccountSettingsTab: View {
 
         Section {
             if account.serverPremium {
-                Label("Waqtu Premium is active on this account.", systemImage: "checkmark.seal.fill")
+                Label("JoyoSukmo Premium is active on this account.", systemImage: "checkmark.seal.fill")
                     .font(.system(size: 12))
                     .foregroundColor(.waqtuPrimary)
             } else {
-                Text("No Waqtu Premium on this account yet. A subscription bought in Waqtu on your iPhone unlocks this Mac too.")
+                Text("No JoyoSukmo Premium on this account yet. A subscription bought in JoyoSukmo on your iPhone unlocks this Mac too.")
                     .font(.caption)
                     .foregroundColor(.waqtuMuted)
                 Button("Check again") {
@@ -247,7 +247,7 @@ struct AccountSettingsTab: View {
                 }
             }
         } header: {
-            Text("Waqtu Premium")
+            Text("JoyoSukmo Premium")
         }
 
         Section {

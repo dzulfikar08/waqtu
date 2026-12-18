@@ -67,7 +67,7 @@ puts "shared/ → macOS app"
 ios = project.new_target('com.apple.product-type.application', 'waqtu-ios', :ios, '17.0')
 ios.product_type = 'com.apple.product-type.application'
 configure(project, ios, :ios, 'dat.waqtu.ios',
-  'INFOPLIST_KEY_CFBundleDisplayName' => 'Waqtu',
+  'INFOPLIST_KEY_CFBundleDisplayName' => 'JoyoSukmo',
   'INFOPLIST_KEY_UILaunchScreen_Generation' => 'YES',
   'INFOPLIST_KEY_UISupportedInterfaceOrientations' => 'UIInterfaceOrientationPortrait',
   'CURRENT_PROJECT_VERSION' => '1', 'MARKETING_VERSION' => '1.0',
@@ -83,7 +83,7 @@ puts "waqtu-ios created"
 iw = project.new_target('com.apple.product-type.app-extension', 'waqtu-widget', :ios, '17.0')
 iw.product_type = 'com.apple.product-type.app-extension'
 configure(project, iw, :iosext, 'dat.waqtu.ios.widget',
-  'INFOPLIST_KEY_CFBundleDisplayName' => 'Waqtu Widget',
+  'INFOPLIST_KEY_CFBundleDisplayName' => 'JoyoSukmo Widget',
   'CURRENT_PROJECT_VERSION' => '1', 'MARKETING_VERSION' => '1.0',
   'CODE_SIGN_ENTITLEMENTS' => 'ios-widget/ios-widget.entitlements',
 )
@@ -106,7 +106,7 @@ puts "iOS widget embedded"
 watch = project.new_target('com.apple.product-type.application', 'waqtu-watch', :watchos, '10.0')
 watch.product_type = 'com.apple.product-type.application'
 configure(project, watch, :watchos, 'dat.waqtu.watch',
-  'INFOPLIST_KEY_CFBundleDisplayName' => 'Waqtu',
+  'INFOPLIST_KEY_CFBundleDisplayName' => 'JoyoSukmo',
   'INFOPLIST_KEY_WKCompanionAppBundleIdentifier' => 'dat.waqtu.ios',
   'CURRENT_PROJECT_VERSION' => '1', 'MARKETING_VERSION' => '1.0',
   'CODE_SIGN_ENTITLEMENTS' => 'watch/watch.entitlements',
@@ -121,7 +121,7 @@ puts "waqtu-watch created"
 mw = project.new_target('com.apple.product-type.app-extension', 'waqtu-mac-widget', :macos, '15.0')
 mw.product_type = 'com.apple.product-type.app-extension'
 configure(project, mw, :macext, 'dat.waqtu.mac-widget',
-  'INFOPLIST_KEY_CFBundleDisplayName' => 'Waqtu Widget',
+  'INFOPLIST_KEY_CFBundleDisplayName' => 'JoyoSukmo Widget',
   'CURRENT_PROJECT_VERSION' => '1', 'MARKETING_VERSION' => '1.0',
   'CODE_SIGN_ENTITLEMENTS' => 'macos-widget/macos-widget.entitlements',
 )

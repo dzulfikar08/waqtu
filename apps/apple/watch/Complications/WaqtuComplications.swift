@@ -22,7 +22,7 @@ struct ComplicationProvider: TimelineProvider {
             prayerName: "Dhuhr",
             countdown: "1:00",
             nextPrayerTime: Date().addingTimeInterval(3600),
-            locationLabel: "Waqtu"
+            locationLabel: "JoyoSukmo"
         )
     }
 
@@ -46,7 +46,7 @@ struct ComplicationProvider: TimelineProvider {
         let name = defaults.string(forKey: "complication_nextPrayerName") ?? "Fajr"
         let countdown = defaults.string(forKey: "complication_countdown") ?? "--"
         let timeInterval = defaults.double(forKey: "complication_nextPrayerTime")
-        let location = defaults.string(forKey: "complication_location") ?? "Waqtu"
+        let location = defaults.string(forKey: "complication_location") ?? "JoyoSukmo"
 
         return ComplicationEntry(
             date: Date(),
@@ -70,7 +70,7 @@ struct WaqtuComplications: Widget {
         ) { entry in
             ComplicationView(entry: entry)
         }
-        .configurationDisplayName("Waqtu Prayer Times")
+        .configurationDisplayName("JoyoSukmo Prayer Times")
         .description("Next prayer time and countdown on your watch face.")
         .supportedFamilies([
             .accessoryCorner,

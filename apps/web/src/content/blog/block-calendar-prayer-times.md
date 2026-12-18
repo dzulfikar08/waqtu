@@ -12,12 +12,12 @@ If you work in a corporate environment with back-to-back meetings, you know the 
 
 Calendar blocking is the simplest way to protect your prayer time. When your calendar shows you as "busy" during prayer times, colleagues won't schedule meetings over them. In Microsoft Teams and Outlook, your status automatically changes to "Busy" — no explanation needed.
 
-## How Waqtu does it automatically
+## How JoyoSukmo does it automatically
 
-1. **Grant calendar access** — Waqtu asks for permission to create events
+1. **Grant calendar access** — JoyoSukmo asks for permission to create events
 2. **Choose your calendar** — Select Exchange, iCloud, or your default
 3. **Enable calendar protection** — Turn it on in Settings → General
-4. **Done** — Waqtu creates daily prayer blocks, refreshed at midnight
+4. **Done** — JoyoSukmo creates daily prayer blocks, refreshed at midnight
 
 ## What your colleagues see
 
@@ -39,9 +39,9 @@ In Outlook, your calendar shows "Prayer – Dhuhr" as busy blocks. Teams automat
 <div class="neu-card p-6 mt-10">
   <p class="font-medium text-[var(--waqtu-text)]">Ready to protect your prayer time?</p>
   <p class="mt-2 text-sm text-[var(--waqtu-muted)]">
-    Download Waqtu, enable calendar protection, and never miss a prayer due to meetings again.
+    Download JoyoSukmo, enable calendar protection, and never miss a prayer due to meetings again.
   </p>
   <a href="/mac#download" class="neu-btn mt-4 inline-flex items-center gap-2 px-6 py-3 font-medium text-[var(--waqtu-bg)]">
-    Download Waqtu
+    Download JoyoSukmo
   </a>
 </div>

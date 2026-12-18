@@ -24,14 +24,14 @@ export interface Props {
 const siteUrl = "https://getwaqtu.com";
 
 const {
-  title = "Waqtu — Prayer Times in Your Menu Bar for Mac",
-  description = "Prayer times in your Mac menu bar. Waqtu blocks your calendar during salah and shows you as busy in Teams and Slack. No ads, no tracking. macOS 12+.",
+  title = "JoyoSukmo — Prayer Times in Your Menu Bar for Mac",
+  description = "Prayer times in your Mac menu bar. JoyoSukmo blocks your calendar during salah and shows you as busy in Teams and Slack. No ads, no tracking. macOS 12+.",
   canonical = "/",
   ogTitle,
   ogDescription,
   ogImage = "/og-image.webp",
-  ogImageAlt = "Waqtu — Prayer times in your Mac menu bar",
-  keywords = "prayer times mac, mac menu bar prayer times, best prayer times app mac, prayer times app macos, salah reminder mac, menu bar prayer times mac, muslim productivity app, calendar prayer blocks, teams busy prayer, slack status prayer, waqtu",
+  ogImageAlt = "JoyoSukmo — Prayer times in your Mac menu bar",
+  keywords = "prayer times mac, mac menu bar prayer times, best prayer times app mac, prayer times app macos, salah reminder mac, menu bar prayer times mac, muslim productivity app, calendar prayer blocks, teams busy prayer, slack status prayer, joyosukmo, waqtu",
   lang = "en",
   alternates = [],
   defaultJsonLd = true,
@@ -59,12 +59,12 @@ const ogImageUrl = new URL(ogImage, siteUrl).href;
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="keywords" content={keywords} />
-    <meta name="author" content="Waqtu" />
+    <meta name="author" content="JoyoSukmo" />
 
     <meta property="og:type" content="website" />
     <meta property="og:locale" content={lang === "id" ? "id_ID" : "en_US"} />
     <meta property="og:url" content={canonicalUrl} />
-    <meta property="og:site_name" content="Waqtu" />
+    <meta property="og:site_name" content="JoyoSukmo" />
     <meta property="og:title" content={ogTitle ?? title} />
     <meta property="og:description" content={ogDescription ?? description} />
     <meta property="og:image" content={ogImageUrl} />

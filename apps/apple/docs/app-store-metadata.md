@@ -4,12 +4,12 @@ Draft copy for App Store Connect. Review and adjust wording/pricing before pasti
 
 ---
 
-## iOS app — `dat.waqtu.ios` (Waqtu)
+## iOS app — `dat.waqtu.ios` (JoyoSukmo)
 
 **App Name** (≤30)
 
 ```
-Waqtu
+JoyoSukmo
 ```
 
 **Subtitle** (≤30)
@@ -27,7 +27,7 @@ See the next prayer countdown at a glance, track your prayer streak, and stay co
 **Description** (≤4000)
 
 ```
-Waqtu is a calm, privacy-first prayer-time companion. It shows the next prayer countdown, today's full schedule, and your prayer streak — and keeps everything in sync across your Mac, iPhone, and Apple Watch.
+JoyoSukmo is a calm, privacy-first prayer-time companion. It shows the next prayer countdown, today's full schedule, and your prayer streak — and keeps everything in sync across your Mac, iPhone, and Apple Watch.
 
 KEY FEATURES
 • Next-prayer countdown, always one glance away
@@ -41,7 +41,7 @@ KEY FEATURES
 PRIVACY FIRST
 Prayer times are calculated on your device from your coordinates — your location never leaves your phone. No analytics, no ads, no trackers.
 
-Waqtu works fully standalone on iPhone. Pair it with the Waqtu Mac app for calendar "busy" protection, reminders, and the full-screen prayer overlay.
+JoyoSukmo works fully standalone on iPhone. Pair it with the JoyoSukmo Mac app for calendar "busy" protection, reminders, and the full-screen prayer overlay.
 
 Apple Watch app and home-screen widgets included.
 ```
@@ -58,7 +58,7 @@ prayer times,adhan,salah,namaz,islamic,muslim,mosque,quran,ramadan,hijri,dua,pra
 **What's New** (v1.0)
 
 ```
-Welcome to Waqtu for iPhone — prayer times, countdown, and streaks, synced across your devices via iCloud. Includes Apple Watch app and widgets.
+Welcome to JoyoSukmo for iPhone — prayer times, countdown, and streaks, synced across your devices via iCloud. Includes Apple Watch app and widgets.
 ```
 
 **App Review Notes**
@@ -73,11 +73,11 @@ The app calculates prayer times on-device from location; no login or account is 
 
 ---
 
-## Mac App Store app — `dat.waqtu` (Waqtu for Mac, 6827054953)
+## Mac App Store app — `dat.waqtu` (JoyoSukmo for Mac, 6827054953)
 
 The listing lives in `apps/apple/store/appstore` (`id/` primary, `en/`, `review_notes.txt`) and is pushed with
 `.github/workflows/store-submit.yml` (platform `mac`), together with the screenshots of `mas-screenshots.yml` and the
-subscriptions `dat.waqtu.mac.premium.monthly` / `.yearly` (group "Waqtu Premium", Rp 29.000 / Rp 249.000). The script
+subscriptions `dat.waqtu.mac.premium.monthly` / `.yearly` (group "JoyoSukmo Premium", Rp 29.000 / Rp 249.000). The script
 gives both subscriptions a 1-week free trial (introductory offer) in every territory where they are sold, and fills the
 Sign-In Information with the review account `review@getwaqtu.com` (the same one as the phone app; password in the
 `REVIEW_ACCOUNT_PASSWORD` secret). To replace a build that is already waiting for review, upload the new one with
@@ -89,5 +89,5 @@ not available to API keys; it is answered by hand in App Store Connect.
 
 ## Pricing notes
 
-- Mac App Store: the same Waqtu Premium prices as the phone apps (Rp 29.000 / Rp 249.000).
-- The direct-download build sells nothing; it unlocks with a subscribed Waqtu account.
+- Mac App Store: the same JoyoSukmo Premium prices as the phone apps (Rp 29.000 / Rp 249.000).
+- The direct-download build sells nothing; it unlocks with a subscribed JoyoSukmo account.

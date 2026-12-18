@@ -21,8 +21,9 @@
       "versionCode": 10,
       "allowBackup": false,
       "adaptiveIcon": {
-        "backgroundColor": "#15211E",
-        "foregroundImage": "./assets/android-icon-foreground.png"
+        "backgroundColor": "#1D6B52",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
       "permissions": ["android.permission.SCHEDULE_EXACT_ALARM"]
@@ -43,7 +44,7 @@
       [
         "expo-audio",
         {
-          "microphonePermission": "Waqtu memakai mikrofon hanya saat kamu merekam: pesan suara untuk lingkaran atau bacaan hafalanmu (rekaman hafalan hanya di ponsel ini dan tidak ikut cadangan).",
+          "microphonePermission": "JoyoSukmo memakai mikrofon hanya saat kamu merekam: pesan suara untuk lingkaran atau bacaan hafalanmu (rekaman hafalan hanya di ponsel ini dan tidak ikut cadangan).",
           "enableBackgroundRecording": false,
           "enableBackgroundPlayback": false
         }
@@ -51,7 +52,7 @@
       [
         "expo-location",
         {
-          "locationWhenInUsePermission": "Waqtu memakai lokasi untuk menghitung waktu sholat. Lokasi tidak dikirim ke server."
+          "locationWhenInUsePermission": "JoyoSukmo memakai lokasi untuk menghitung waktu sholat. Lokasi tidak dikirim ke server."
         }
       ],
       [
@@ -80,6 +81,12 @@
             "image": "./assets/splash-icon.png",
             "backgroundColor": "#1A2E25"
           }
+        }
+      ],
+      [
+        "./plugins/withDisplayName",
+        {
+          "name": "JoyoSukmo"
         }
       ]
     ],

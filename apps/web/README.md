@@ -6,11 +6,11 @@ getwaqtu.com: Astro 7 on Cloudflare Workers (worker `waqtu-landing-astro`).
 | -------------------------- | ---------------------------------------------------------------------------------- |
 | `/`                        | Mobile landing in Indonesian (default): waitlist, Premium, Ramadhan countdown, FAQ |
 | `/en/`                     | Same page in English                                                               |
-| `/mac`                     | Waqtu for Mac landing, download and Premium pricing (English)                      |
+| `/mac`                     | JoyoSukmo for Mac landing, download and Premium pricing (English)                      |
 | `/blog`, `/resources`, ... | Content pages (English)                                                            |
 | `POST /api/waitlist`       | Waitlist signup, stores into D1 (`prerender = false`)                              |
 
-The site sells nothing. Waqtu Premium is bought in the App Store, Google Play or the Mac App Store edition;
+The site sells nothing. JoyoSukmo Premium is bought in the App Store, Google Play or the Mac App Store edition;
 Polar webhooks go to the API worker (`/v1/billing/polar/webhook`).
 
 Landing copy for both languages lives in `src/i18n/landing.ts` (one shape, no per-language template).

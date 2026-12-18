@@ -134,7 +134,7 @@ struct TrialEndingSoonModal: View {
             Text("Trial ending soon")
                 .font(.system(size: 18, weight: .semibold))
                 .foregroundColor(.waqtuText)
-            Text("Your trial ends tomorrow. Subscribe to Waqtu Premium, or sign in with a subscribed Waqtu account, to keep using Waqtu.")
+            Text("Your trial ends tomorrow. Subscribe to JoyoSukmo Premium, or sign in with a subscribed JoyoSukmo account, to keep using JoyoSukmo.")
                 .font(.system(size: 14))
                 .foregroundColor(.waqtuMuted)
                 .multilineTextAlignment(.center)
@@ -159,13 +159,13 @@ struct UpgradeMenuView: View {
     var body: some View {
         VStack(spacing: 14) {
             #if MAS
-            Text("Subscribe to Waqtu Premium to use Waqtu, or sign in with a Waqtu account that has it.")
+            Text("Subscribe to JoyoSukmo Premium to use JoyoSukmo, or sign in with a JoyoSukmo account that has it.")
                 .font(.system(size: 13))
                 .foregroundColor(.waqtuText)
                 .multilineTextAlignment(.center)
                 .fixedSize(horizontal: false, vertical: true)
             #else
-            Text("Subscribe to Waqtu Premium or sign in with your Waqtu account to keep using Waqtu.")
+            Text("Subscribe to JoyoSukmo Premium or sign in with your JoyoSukmo account to keep using JoyoSukmo.")
                 .font(.system(size: 13))
                 .foregroundColor(.waqtuText)
                 .multilineTextAlignment(.center)
@@ -936,7 +936,7 @@ struct UpgradeFullScreenView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 16) {
                     #if MAS
-                    Text("Get Waqtu Premium")
+                    Text("Get JoyoSukmo Premium")
                         .font(.system(size: 22, weight: .semibold))
                         .foregroundColor(.waqtuText)
                     #else
@@ -992,7 +992,7 @@ struct PremiumOfferView: View {
                         .foregroundColor(.waqtuMuted)
                 }
                 #endif
-                Text("Waqtu Premium is one subscription for your Mac and iPhone, kept by your Waqtu account. It includes sync across your devices and Circles.")
+                Text("JoyoSukmo Premium is one subscription for your Mac and iPhone, kept by your JoyoSukmo account. It includes sync across your devices and Circles.")
                     .font(.system(size: 13))
                     .foregroundColor(.waqtuText)
                     .fixedSize(horizontal: false, vertical: true)
@@ -1010,7 +1010,7 @@ struct PremiumOfferView: View {
         HStack(spacing: 8) {
             Image(systemName: "checkmark.circle.fill")
                 .foregroundColor(.waqtuPrimary)
-            Text("Waqtu Premium is active.")
+            Text("JoyoSukmo Premium is active.")
                 .font(.system(size: 14))
                 .foregroundColor(.waqtuText)
         }
@@ -1022,7 +1022,7 @@ struct PremiumOfferView: View {
                 .buttonStyle(.bordered)
                 .tint(.waqtuPrimary)
         } else {
-            Text("Premium via your Waqtu account. Manage the subscription where you bought it.")
+            Text("Premium via your JoyoSukmo account. Manage the subscription where you bought it.")
                 .font(.system(size: 12))
                 .foregroundColor(.waqtuMuted)
         }
@@ -1074,7 +1074,7 @@ struct PremiumOfferView: View {
         .task { await store.loadProducts() }
 
         if !viewModel.account.isSignedIn {
-            Text("Sign in under Account before subscribing so Premium also unlocks Waqtu on your iPhone.")
+            Text("Sign in under Account before subscribing so Premium also unlocks JoyoSukmo on your iPhone.")
                 .font(.system(size: 12))
                 .foregroundColor(.waqtuMuted)
                 .fixedSize(horizontal: false, vertical: true)
@@ -1125,15 +1125,15 @@ struct PremiumOfferView: View {
     #else
     @ViewBuilder
     private var phoneSection: some View {
-        Text("Subscribe in Waqtu on your iPhone or Android phone (Rp 29.000/month or Rp 249.000/year), then sign in here under Account with the same Waqtu account.")
+        Text("Subscribe in JoyoSukmo on your iPhone or Android phone (Rp 29.000/month or Rp 249.000/year), then sign in here under Account with the same JoyoSukmo account.")
             .font(.system(size: 13))
             .foregroundColor(.waqtuMuted)
             .fixedSize(horizontal: false, vertical: true)
         HStack(spacing: 8) {
-            Button("Waqtu for iPhone") { NSWorkspace.shared.open(Self.iPhoneURL) }
+            Button("JoyoSukmo for iPhone") { NSWorkspace.shared.open(Self.iPhoneURL) }
                 .buttonStyle(.borderedProminent)
                 .tint(.waqtuPrimary)
-            Button("Waqtu for Android") { NSWorkspace.shared.open(Self.androidURL) }
+            Button("JoyoSukmo for Android") { NSWorkspace.shared.open(Self.androidURL) }
                 .buttonStyle(.borderedProminent)
                 .tint(.waqtuPrimary)
         }
@@ -1144,7 +1144,7 @@ struct PremiumOfferView: View {
             .buttonStyle(.bordered)
             .tint(.waqtuPrimary)
         }
-        Button("More about Waqtu Premium") { NSWorkspace.shared.open(Self.pricingURL) }
+        Button("More about JoyoSukmo Premium") { NSWorkspace.shared.open(Self.pricingURL) }
             .buttonStyle(.link)
     }
     #endif
@@ -1538,7 +1538,7 @@ struct GeneralSettingsTab: View {
                             settings.launchAtLogin = false
                         }
                     }
-                Text("Start Waqtu automatically when you log in.")
+                Text("Start JoyoSukmo automatically when you log in.")
                     .font(.caption)
                     .foregroundColor(.waqtuMuted)
             } header: {
@@ -1579,15 +1579,15 @@ struct GeneralSettingsTab: View {
                 settings.hasSeenCalendarProtectionExplanation = true
             }
         } message: {
-            Text("Waqtu will create daily prayer blocks in your calendar so you appear busy during prayer times. Events are recreated every day to match changing prayer times.")
+            Text("JoyoSukmo will create daily prayer blocks in your calendar so you appear busy during prayer times. Events are recreated every day to match changing prayer times.")
         }
-        .alert("Remove All Waqtu Events?", isPresented: $showRemoveWaqtuEventsAlert) {
+        .alert("Remove All JoyoSukmo Events?", isPresented: $showRemoveWaqtuEventsAlert) {
             Button("Cancel", role: .cancel) {}
             Button("Remove All", role: .destructive) {
                 viewModel?.removeAllWaqtuEvents()
             }
         } message: {
-            Text("This will delete all prayer block events created by Waqtu from your calendar. Your other events are not affected.")
+            Text("This will delete all prayer block events created by JoyoSukmo from your calendar. Your other events are not affected.")
         }
     }
 
@@ -1654,7 +1654,7 @@ struct CalendarProtectionSection: View {
                     }
                     .buttonStyle(.bordered)
                     .tint(.waqtuPrimary)
-                    Text("If System Settings already shows Full Access, toggle Waqtu off then on to refresh. Restart Mac if it still fails.")
+                    Text("If System Settings already shows Full Access, toggle JoyoSukmo off then on to refresh. Restart Mac if it still fails.")
                         .font(.caption)
                         .foregroundColor(.waqtuMuted)
                 }
@@ -1675,7 +1675,7 @@ struct CalendarProtectionSection: View {
                     .buttonStyle(.bordered)
                     .tint(.waqtuPrimary)
                     .disabled(isRefreshingCalendarAccess)
-                    Text("Re-request full access and reload calendars. Use if your Outlook or other calendars don't appear. If they still don't show, quit and reopen Waqtu.")
+                    Text("Re-request full access and reload calendars. Use if your Outlook or other calendars don't appear. If they still don't show, quit and reopen JoyoSukmo.")
                         .font(.caption)
                         .foregroundColor(.waqtuMuted)
                 }
@@ -1754,7 +1754,7 @@ struct CalendarProtectionSection: View {
                     NotificationCenter.default.post(name: Notification.Name("calendarProtectionSettingsChanged"), object: nil)
                 }
 
-                Button("Remove all Waqtu events from calendar", role: .destructive) {
+                Button("Remove all JoyoSukmo events from calendar", role: .destructive) {
                     onRemoveAllWaqtuEvents()
                 }
                 .font(.caption)
@@ -1863,7 +1863,7 @@ struct AboutSettingsTab: View {
                 .resizable()
                 .aspectRatio(contentMode: .fit)
                 .frame(width: 80, height: 80)
-            Text(verbatim: "Waqtu")
+            Text(verbatim: "JoyoSukmo")
                 .font(.system(size: 24, weight: .bold))
                 .foregroundColor(.waqtuText)
             Text("Prayer times for your day")
@@ -1910,7 +1910,7 @@ struct AboutSettingsTab: View {
 
             if let onReset = onResetWaqtu {
                 VStack(alignment: .leading, spacing: 8) {
-                    Button("Reset Waqtu", role: .destructive) {
+                    Button("Reset JoyoSukmo", role: .destructive) {
                         showResetConfirmation = true
                     }
                     .buttonStyle(.bordered)
@@ -1920,10 +1920,10 @@ struct AboutSettingsTab: View {
 
                     DisclosureGroup("Clean uninstall (manual)") {
                         VStack(alignment: .leading, spacing: 6) {
-                            Text("1. Quit Waqtu")
-                            Text("2. Drag Waqtu from Applications to Trash")
+                            Text("1. Quit JoyoSukmo")
+                            Text("2. Drag JoyoSukmo from Applications to Trash")
                             Text("3. Delete: ~/Library/Preferences/dat.waqtu.plist")
-                            Text("4. System Settings → Privacy & Security → Calendars → remove Waqtu")
+                            Text("4. System Settings → Privacy & Security → Calendars → remove JoyoSukmo")
                             Text("5. Restart Mac (clears calaccessd state)")
                         }
                         .font(.caption)
@@ -1938,13 +1938,13 @@ struct AboutSettingsTab: View {
         }
         .frame(maxWidth: .infinity)
         .background(Color.waqtuBackground)
-        .alert("Reset Waqtu?", isPresented: $showResetConfirmation) {
+        .alert("Reset JoyoSukmo?", isPresented: $showResetConfirmation) {
             Button("Cancel", role: .cancel) {}
             Button("Reset & Quit", role: .destructive) {
                 onResetWaqtu?()
             }
         } message: {
-            Text("All settings will be reset to defaults, Waqtu events will be removed from your calendar, and the app will quit. Your subscription is not affected. Reopen Waqtu to start fresh.")
+            Text("All settings will be reset to defaults, JoyoSukmo events will be removed from your calendar, and the app will quit. Your subscription is not affected. Reopen JoyoSukmo to start fresh.")
         }
     }
 
@@ -1968,7 +1968,7 @@ struct AboutSettingsTab: View {
                 Image(systemName: "checkmark.circle.fill")
                     .font(.system(size: 12))
                     .foregroundColor(.waqtuPrimary)
-                Text("Premium via your Waqtu account")
+                Text("Premium via your JoyoSukmo account")
                     .font(.system(size: 12, weight: .medium))
                     .foregroundColor(.waqtuText)
             }

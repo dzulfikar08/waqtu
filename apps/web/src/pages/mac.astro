@@ -27,7 +27,7 @@ const features = [
   {
     title: "Calm reminders, not alarms",
     description:
-      "A peaceful overlay when it’s time to pray. You dismiss it when you’re ready. Waqtu waits.",
+      "A peaceful overlay when it’s time to pray. You dismiss it when you’re ready. JoyoSukmo waits.",
     icon: "bell",
   },
   {
@@ -64,10 +64,10 @@ const faqs = [
   {
     question: "How does calendar protection work?",
     answer:
-      "Waqtu creates events in your default calendar app, or syncs with Exchange/iCloud calendars. These events show you as 'busy' during prayer times — Outlook and Teams reflect this automatically.",
+      "JoyoSukmo creates events in your default calendar app, or syncs with Exchange/iCloud calendars. These events show you as 'busy' during prayer times — Outlook and Teams reflect this automatically.",
   },
   {
-    question: "Does Waqtu work offline?",
+    question: "Does JoyoSukmo work offline?",
     answer:
       "Yes. Prayer times are calculated locally on your Mac. Internet is only needed for the initial download and updates.",
   },
@@ -79,37 +79,37 @@ const faqs = [
   {
     question: "Is there a free trial?",
     answer:
-      "Yes. Download Waqtu and try it free on your Mac. After the trial, Premium comes from your Waqtu account: subscribe once (Rp 29.000/month or Rp 249.000/year) and it unlocks every device you sign in on.",
+      "Yes. Download JoyoSukmo and try it free on your Mac. After the trial, Premium comes from your JoyoSukmo account: subscribe once (Rp 29.000/month or Rp 249.000/year) and it unlocks every device you sign in on.",
   },
   {
     question: "How do I subscribe, and how do refunds work?",
     answer:
-      "Waqtu Premium is sold in the App Store (iPhone), Google Play (Android) and the Mac App Store edition of Waqtu. The website does not sell anything. Billing, cancelling and refunds are handled by Apple or Google under their store rules.",
+      "JoyoSukmo Premium is sold in the App Store (iPhone), Google Play (Android) and the Mac App Store edition of JoyoSukmo. The website does not sell anything. Billing, cancelling and refunds are handled by Apple or Google under their store rules.",
   },
   {
-    question: "How is Waqtu different from other prayer apps?",
+    question: "How is JoyoSukmo different from other prayer apps?",
     answer:
-      "Waqtu is the only native Mac app that combines menu bar prayer countdown with automatic calendar blocking. Other apps show prayer times — Waqtu also ensures your colleagues see you as busy during prayers, directly in Teams and Outlook.",
+      "JoyoSukmo is the only native Mac app that combines menu bar prayer countdown with automatic calendar blocking. Other apps show prayer times — JoyoSukmo also ensures your colleagues see you as busy during prayers, directly in Teams and Outlook.",
   },
   {
-    question: "Does Waqtu support different prayer calculation methods?",
+    question: "Does JoyoSukmo support different prayer calculation methods?",
     answer:
-      "Yes. Waqtu supports multiple calculation methods including MWL, ISNA, Egyptian General Authority, and Umm al-Qura. You can also adjust the Asr calculation for Hanafi or Shafi'i madhab.",
+      "Yes. JoyoSukmo supports multiple calculation methods including MWL, ISNA, Egyptian General Authority, and Umm al-Qura. You can also adjust the Asr calculation for Hanafi or Shafi'i madhab.",
   },
   {
-    question: "Does Waqtu integrate with Slack?",
+    question: "Does JoyoSukmo integrate with Slack?",
     answer:
-      "Yes. Waqtu can automatically set your Slack status to ‘Praying’ during prayer times. Simply add a Slack User OAuth Token in Settings → Slack tab. Your status auto-clears when the prayer block ends using Slack’s native expiration. You’ll need to create a Slack app with the users.profile:write scope at api.slack.com/apps.",
+      "Yes. JoyoSukmo can automatically set your Slack status to ‘Praying’ during prayer times. Simply add a Slack User OAuth Token in Settings → Slack tab. Your status auto-clears when the prayer block ends using Slack’s native expiration. You’ll need to create a Slack app with the users.profile:write scope at api.slack.com/apps.",
   },
   {
-    question: "Can I match Waqtu to my local mosque times?",
+    question: "Can I match JoyoSukmo to my local mosque times?",
     answer:
       "Yes. You can add a custom time offset for each prayer to match your local mosque schedule. This ensures your calendar blocks and reminders align with your congregation.",
   },
   {
-    question: "Does Waqtu have a focus timer?",
+    question: "Does JoyoSukmo have a focus timer?",
     answer:
-      "Yes. Waqtu includes a built-in Pomodoro timer that plays murattal, dzikir, or sholawat in the background while you work. Start a focus session, pick your reciter or dhikr, and stay locked in — perfect for deep work between prayers.",
+      "Yes. JoyoSukmo includes a built-in Pomodoro timer that plays murattal, dzikir, or sholawat in the background while you work. Start a focus session, pick your reciter or dhikr, and stay locked in — perfect for deep work between prayers.",
   },
 ];
 
@@ -134,7 +134,7 @@ const guides = [
     href: "/blog/show-prayer-times-menu-bar-mac",
     tag: "Setup Guide",
     title: "How to Show Prayer Times in Your Mac Menu Bar",
-    blurb: "Step-by-step: install Waqtu, set your location, and get a prayer countdown in your menu bar in minutes.",
+    blurb: "Step-by-step: install JoyoSukmo, set your location, and get a prayer countdown in your menu bar in minutes.",
   },
   {
     href: "/blog/block-calendar-prayer-times",
@@ -146,7 +146,7 @@ const guides = [
     href: "/blog/muslim-pro-privacy-lesson",
     tag: "Privacy",
     title: "Why Your Prayer App Shouldn’t Track You",
-    blurb: "The Muslim Pro data scandal — and why Waqtu calculates everything offline.",
+    blurb: "The Muslim Pro data scandal — and why JoyoSukmo calculates everything offline.",
   },
 ];
 
@@ -165,15 +165,15 @@ const trust = ["No ads", "No tracking", "Works offline", "macOS 12+", "Free tria
 
     <!-- ===== HEADER ===== -->
     <header id="site-header" data-scrolled="false" data-menu-open="false" class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-4 sm:px-6 md:px-14 transition-all duration-300 ease-out">
-      <a href="/" class="font-display text-xl font-semibold tracking-tight text-[var(--waqtu-text)] relative z-50">Waqtu</a>
+      <a href="/" class="font-display text-xl font-semibold tracking-tight text-[var(--waqtu-text)] relative z-50">JoyoSukmo</a>
 
       <nav class="hidden sm:flex items-center gap-8 text-sm">
         <a href="#features" class="text-[var(--waqtu-muted)] hover:text-[var(--waqtu-text)] transition-colors" data-s-event="nav_click" data-s-event-props='{"destination":"features"}'>Features</a>
         <a href="#pricing" class="text-[var(--waqtu-muted)] hover:text-[var(--waqtu-text)] transition-colors" data-s-event="nav_click" data-s-event-props='{"destination":"pricing"}'>Pricing</a>
         <a href="#faq" class="text-[var(--waqtu-muted)] hover:text-[var(--waqtu-text)] transition-colors" data-s-event="nav_click" data-s-event-props='{"destination":"faq"}'>FAQ</a>
         <a href="/en/" class="text-[var(--waqtu-muted)] hover:text-[var(--waqtu-text)] transition-colors" data-s-event="nav_click" data-s-event-props='{"destination":"mobile"}'>iOS &amp; Android</a>
-        <a href="#download" class="neu-btn inline-flex items-center gap-2 px-5 py-2.5 font-medium text-[var(--waqtu-bg)]" data-s-event="cta_click" data-s-event-props='{"location":"header","text":"Try Waqtu free"}'>
-          <span>Try Waqtu free</span>
+        <a href="#download" class="neu-btn inline-flex items-center gap-2 px-5 py-2.5 font-medium text-[var(--waqtu-bg)]" data-s-event="cta_click" data-s-event-props='{"location":"header","text":"Try JoyoSukmo free"}'>
+          <span>Try JoyoSukmo free</span>
           <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M19 12l-7 7-7-7" /></svg>
         </a>
       </nav>
@@ -190,7 +190,7 @@ const trust = ["No ads", "No tracking", "Works offline", "macOS 12+", "Free tria
           <a href="#faq" data-nav class="text-3xl font-medium text-[var(--waqtu-text)] hover:text-[var(--waqtu-primary)] transition-colors py-2">FAQ</a>
           <a href="/en/" data-nav class="text-3xl font-medium text-[var(--waqtu-text)] hover:text-[var(--waqtu-primary)] transition-colors py-2">iOS &amp; Android</a>
           <a href="#download" data-nav class="neu-btn mt-4 inline-flex items-center gap-2 px-10 py-4 text-xl font-medium text-[var(--waqtu-bg)]">
-            <span>Try Waqtu free</span>
+            <span>Try JoyoSukmo free</span>
             <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M19 12l-7 7-7-7" /></svg>
           </a>
         </nav>
@@ -211,12 +211,12 @@ const trust = ["No ads", "No tracking", "Works offline", "macOS 12+", "Free tria
             Why not <span class="text-[var(--waqtu-gold)] not-italic font-medium">prayer</span>?
           </p>
           <p class="animate-fade-up mt-6 max-w-lg text-lg leading-relaxed text-[var(--waqtu-muted)]" style="animation-delay:160ms; opacity:0;">
-            Waqtu blocks your work calendar during every salah. Teams, Outlook, and Slack show you as busy — no explanation needed.
+            JoyoSukmo blocks your work calendar during every salah. Teams, Outlook, and Slack show you as busy — no explanation needed.
           </p>
 
           <div class="animate-fade-up mt-10 flex flex-wrap items-center justify-center gap-4" style="animation-delay:240ms; opacity:0;">
-            <a href="#download" class="neu-btn group inline-flex items-center gap-2 px-7 py-3.5 font-medium text-[var(--waqtu-bg)]" data-s-event="cta_click" data-s-event-props='{"location":"hero","text":"Try Waqtu free"}'>
-              <span>Try Waqtu free</span>
+            <a href="#download" class="neu-btn group inline-flex items-center gap-2 px-7 py-3.5 font-medium text-[var(--waqtu-bg)]" data-s-event="cta_click" data-s-event-props='{"location":"hero","text":"Try JoyoSukmo free"}'>
+              <span>Try JoyoSukmo free</span>
               <svg class="h-4 w-4 transition-transform group-hover:translate-y-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M19 12l-7 7-7-7" /></svg>
             </a>
             <a href="#features" class="text-[var(--waqtu-muted)] transition-colors hover:text-[var(--waqtu-text)]" data-s-event="nav_click" data-s-event-props='{"destination":"features","location":"hero"}'>See how it works</a>
@@ -298,12 +298,12 @@ const trust = ["No ads", "No tracking", "Works offline", "macOS 12+", "Free tria
       <!-- ===== VISUAL SHOWCASE ===== -->
       <section class="relative z-10 section-tint-1 border-y border-[var(--waqtu-border)] px-6 py-20 sm:px-10 md:px-14 md:py-28">
         <div class="mx-auto max-w-5xl">
-          <h2 class="font-display mb-3 text-center text-2xl font-semibold tracking-tight text-[var(--waqtu-text)] sm:text-3xl">See Waqtu in Action — Menu Bar, Reminders, Calendar</h2>
+          <h2 class="font-display mb-3 text-center text-2xl font-semibold tracking-tight text-[var(--waqtu-text)] sm:text-3xl">See JoyoSukmo in Action — Menu Bar, Reminders, Calendar</h2>
           <p class="mx-auto mb-12 max-w-md text-center text-[var(--waqtu-muted)]">Prayer times at a glance. Calm reminders. Calendar blocked.</p>
 
           <div class="grid gap-6 md:grid-cols-3">
             <div class="neu-card flex flex-col p-4 cursor-pointer hover:-translate-y-1 transition-transform" data-media="menuBar" data-s-event="media_expand" data-s-event-props='{"type":"image","media":"menuBar"}'>
-              <img src="/waqtu-4.webp" alt="Waqtu menu bar showing prayer time countdown" width="640" height="360" fetchpriority="high" decoding="async" class="w-full rounded-lg object-cover aspect-video" />
+              <img src="/waqtu-4.webp" alt="JoyoSukmo menu bar showing prayer time countdown" width="640" height="360" fetchpriority="high" decoding="async" class="w-full rounded-lg object-cover aspect-video" />
               <p class="mt-3 px-1 text-sm text-[var(--waqtu-muted)]">Prayer countdown at a glance</p>
             </div>
             <div class="neu-card flex flex-col p-4 cursor-pointer hover:-translate-y-1 transition-transform" data-media="video2" data-s-event="media_expand" data-s-event-props='{"type":"video","media":"fullscreen_reminder"}'>
@@ -321,12 +321,12 @@ const trust = ["No ads", "No tracking", "Works offline", "macOS 12+", "Free tria
       <!-- ===== WHY WAQTU / COMPARISON ===== -->
       <section class="relative z-10 section-tint-2 border-y border-[var(--waqtu-border)] px-6 py-24 sm:px-10 md:px-14 md:py-32">
         <div class="mx-auto max-w-3xl">
-          <h2 class="font-display mb-3 text-center text-2xl font-semibold tracking-tight text-[var(--waqtu-text)] sm:text-3xl">Why Waqtu Is the Best Mac Prayer Times App</h2>
+          <h2 class="font-display mb-3 text-center text-2xl font-semibold tracking-tight text-[var(--waqtu-text)] sm:text-3xl">Why JoyoSukmo Is the Best Mac Prayer Times App</h2>
           <p class="mx-auto mb-12 max-w-md text-center text-[var(--waqtu-muted)]">The only native Mac app that puts prayer times in your menu bar and blocks your calendar at the same time — all offline.</p>
           <div class="overflow-x-auto">
             <table class="comparison-table">
               <thead>
-                <tr><th></th><th class="waqtu-col">Waqtu</th><th>Sajda</th><th>Guidance</th><th>PrayerCal</th></tr>
+                <tr><th></th><th class="waqtu-col">JoyoSukmo</th><th>Sajda</th><th>Guidance</th><th>PrayerCal</th></tr>
               </thead>
               <tbody>
                 <tr><td>Menu bar countdown</td><td class="waqtu-col"><span class="check">&#10003;</span></td><td><span class="check">&#10003;</span></td><td><span class="check">&#10003;</span></td><td><span class="dash">&mdash;</span></td></tr>
@@ -350,14 +350,14 @@ const trust = ["No ads", "No tracking", "Works offline", "macOS 12+", "Free tria
           <div class="neu-card p-8 sm:p-10">
             <svg class="mb-4 h-8 w-8 text-[var(--waqtu-gold)]/40" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" /></svg>
             <p class="text-lg leading-relaxed text-[var(--waqtu-text)]">
-              I built Waqtu because I was spending 12 hours a day in front of my Mac and missing prayers because of meetings. Now my calendar automatically blocks prayer times, and I&rsquo;ve been consistent for months.
+              I built JoyoSukmo because I was spending 12 hours a day in front of my Mac and missing prayers because of meetings. Now my calendar automatically blocks prayer times, and I&rsquo;ve been consistent for months.
             </p>
             <div class="mt-6 flex items-center gap-3">
               <img src="/dzulfikar.webp" alt="Dzulfikar, Founder" width="40" height="40" class="h-10 w-10 rounded-full object-cover" />
-              <div><p class="text-sm font-medium text-[var(--waqtu-text)]">Dzulfikar</p><p class="text-xs text-[var(--waqtu-muted)]">Founder, Waqtu</p></div>
+              <div><p class="text-sm font-medium text-[var(--waqtu-text)]">Dzulfikar</p><p class="text-xs text-[var(--waqtu-muted)]">Founder, JoyoSukmo</p></div>
             </div>
             <p class="mt-4 text-sm text-[var(--waqtu-muted)] leading-relaxed">
-              A solo-built, privacy-first Mac app. <a href="/blog/why-mac-prayer-times-app" class="text-[var(--waqtu-primary)] hover:underline">Read why I built Waqtu &rarr;</a>
+              A solo-built, privacy-first Mac app. <a href="/blog/why-mac-prayer-times-app" class="text-[var(--waqtu-primary)] hover:underline">Read why I built JoyoSukmo &rarr;</a>
             </p>
           </div>
           <p class="mt-6 text-center text-sm text-[var(--waqtu-muted)]">
@@ -371,8 +371,8 @@ const trust = ["No ads", "No tracking", "Works offline", "macOS 12+", "Free tria
         <div class="mx-auto max-w-lg">
           <h2 class="font-display mb-12 text-center text-2xl font-semibold tracking-tight text-[var(--waqtu-text)] sm:text-3xl">One subscription. Every device.</h2>
           <div class="neu-card p-8 sm:p-10">
-            <h3 class="font-display text-center text-lg font-semibold text-[var(--waqtu-text)]">Waqtu Premium</h3>
-            <p class="mt-4 text-center text-sm text-[var(--waqtu-muted)]">One subscription on your Waqtu account unlocks Mac, iPhone and Android.</p>
+            <h3 class="font-display text-center text-lg font-semibold text-[var(--waqtu-text)]">JoyoSukmo Premium</h3>
+            <p class="mt-4 text-center text-sm text-[var(--waqtu-muted)]">One subscription on your JoyoSukmo account unlocks Mac, iPhone and Android.</p>
             <div class="mt-6 flex flex-wrap items-baseline justify-center gap-x-3 gap-y-1">
               <span class="font-display text-4xl font-bold text-[var(--waqtu-text)]">Rp 29.000</span>
               <span class="text-lg text-[var(--waqtu-muted)]">/ month</span>
@@ -404,7 +404,7 @@ const trust = ["No ads", "No tracking", "Works offline", "macOS 12+", "Free tria
               <a href={PLAY_STORE_URL} target="_blank" rel="noopener" class="neu-btn-secondary block flex-1 px-6 py-3.5 text-center font-medium text-[var(--waqtu-text)]" data-s-event="store_click" data-s-event-props='{"location":"pricing","store":"google_play"}'>Google Play (Android)</a>
             </div>
 
-            <p class="mt-4 text-center text-xs text-[var(--waqtu-muted)]">On the Mac: download Waqtu below and try it free. For Premium, sign in with your Waqtu account after subscribing on iPhone or Android, or subscribe in the Mac App Store edition. Billing and refunds are handled by Apple or Google.</p>
+            <p class="mt-4 text-center text-xs text-[var(--waqtu-muted)]">On the Mac: download JoyoSukmo below and try it free. For Premium, sign in with your JoyoSukmo account after subscribing on iPhone or Android, or subscribe in the Mac App Store edition. Billing and refunds are handled by Apple or Google.</p>
             <p class="mt-4 text-center text-sm text-[var(--waqtu-muted)]"><a href="#download" class="text-[var(--waqtu-primary)] hover:underline">Try free on your Mac</a></p>
           </div>
         </div>
@@ -413,7 +413,7 @@ const trust = ["No ads", "No tracking", "Works offline", "macOS 12+", "Free tria
       <!-- ===== FAQ ===== -->
       <section id="faq" class="relative z-10 section-tint-blue border-y border-[var(--waqtu-border)] px-6 py-24 sm:px-10 md:px-14 md:py-32">
         <div class="mx-auto max-w-3xl">
-          <h2 class="font-display mb-12 text-center text-2xl font-semibold tracking-tight text-[var(--waqtu-text)] sm:text-3xl">Frequently Asked Questions About Waqtu</h2>
+          <h2 class="font-display mb-12 text-center text-2xl font-semibold tracking-tight text-[var(--waqtu-text)] sm:text-3xl">Frequently Asked Questions About JoyoSukmo</h2>
           <div class="space-y-0">
             {faqs.map((faq) => (
               <div class="faq-item">
@@ -454,8 +454,8 @@ const trust = ["No ads", "No tracking", "Works offline", "macOS 12+", "Free tria
           <h2 class="font-display text-2xl font-semibold tracking-tight text-[var(--waqtu-text)] sm:text-3xl">Start today</h2>
           <p class="mt-3 text-[var(--waqtu-muted)]">Free to try. No account needed. macOS 12+.</p>
           <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:mt-10 sm:flex-row sm:gap-4">
-            <a data-download-url href="#" class="neu-btn group inline-flex items-center gap-2 px-8 py-4 font-medium text-[var(--waqtu-bg)] sm:px-10" data-s-event="download_click" data-s-event-props='{"location":"download_cta","text":"Download Waqtu"}'>
-              Download Waqtu
+            <a data-download-url href="#" class="neu-btn group inline-flex items-center gap-2 px-8 py-4 font-medium text-[var(--waqtu-bg)] sm:px-10" data-s-event="download_click" data-s-event-props='{"location":"download_cta","text":"Download JoyoSukmo"}'>
+              Download JoyoSukmo
               <svg class="h-4 w-4 transition-transform group-hover:translate-y-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 14l-7 7m0 0l-7-7m7 7V3" /></svg>
             </a>
             <a href="#pricing" class="neu-btn-secondary inline-flex items-center gap-2 px-8 py-4 font-medium text-[var(--waqtu-text)] sm:px-10" data-s-event="cta_click" data-s-event-props='{"location":"download_cta","text":"See Premium"}'>
@@ -475,7 +475,7 @@ const trust = ["No ads", "No tracking", "Works offline", "macOS 12+", "Free tria
       <!-- ===== FOOTER ===== -->
       <footer class="relative z-10 border-t border-[var(--waqtu-border)] px-6 py-10 sm:px-10 md:px-14">
         <div class="mx-auto max-w-6xl flex flex-col items-center justify-between gap-6 sm:flex-row">
-          <span class="font-display text-sm font-medium text-[var(--waqtu-muted)]">Waqtu</span>
+          <span class="font-display text-sm font-medium text-[var(--waqtu-muted)]">JoyoSukmo</span>
           <nav class="flex flex-wrap items-center justify-center gap-6 text-sm">
             <a href="/en/" class="text-[var(--waqtu-muted)] hover:text-[var(--waqtu-text)] transition-colors" data-s-event="footer_link_click" data-s-event-props='{"link":"mobile"}'>iOS &amp; Android</a>
             <a href="/changelog" class="text-[var(--waqtu-muted)] hover:text-[var(--waqtu-text)] transition-colors" data-s-event="footer_link_click" data-s-event-props='{"link":"changelog"}'>Changelog</a>
@@ -485,7 +485,7 @@ const trust = ["No ads", "No tracking", "Works offline", "macOS 12+", "Free tria
             <a href="/terms" class="text-[var(--waqtu-muted)] hover:text-[var(--waqtu-text)] transition-colors" data-s-event="footer_link_click" data-s-event-props='{"link":"terms"}'>Terms</a>
             <a href="mailto:dzulfikar.at@gmail.com" class="text-[var(--waqtu-muted)] hover:text-[var(--waqtu-text)] transition-colors" data-s-event="footer_link_click" data-s-event-props='{"link":"support"}'>Support</a>
           </nav>
-          <p class="text-sm text-[var(--waqtu-muted)]">&copy; 2026 Waqtu</p>
+          <p class="text-sm text-[var(--waqtu-muted)]">&copy; 2026 JoyoSukmo</p>
         </div>
       </footer>
     </main>

@@ -1,4 +1,4 @@
-Waqtu lives in your Mac's menu bar and keeps prayer time protected during a busy workday. Prayer times are calculated on your Mac, and your location is never sent to a server.
+JoyoSukmo lives in your Mac's menu bar and keeps prayer time protected during a busy workday. Prayer times are calculated on your Mac, and your location is never sent to a server.
 
 In the menu bar
 • The next prayer and a live countdown, always one glance away, with today's five prayers and the Hijri date.
@@ -8,7 +8,7 @@ In the menu bar
 Reminders that respect your work
 • A full-screen prayer reminder with a countdown, in a light or dark theme, with an optional adhan.
 • Notifications 5 to 30 minutes before each prayer.
-• Calendar protection: Waqtu adds short "busy" blocks for the prayers to your calendar, so colleagues see you as unavailable in Outlook, Teams and other calendar apps.
+• Calendar protection: JoyoSukmo adds short "busy" blocks for the prayers to your calendar, so colleagues see you as unavailable in Outlook, Teams and other calendar apps.
 • Optional Slack status while you pray.
 • A focus timer (Pomodoro) aligned with prayer times, with dhikr and Qur'an verse breaks.
 
@@ -21,8 +21,8 @@ Ramadan
 Halaqah and hafalan
 • The halaqah program and a memorization (hafalan) companion, and Circles: small anonymous halaqah circles to share reflections and voice notes.
 
-Waqtu Premium
-Waqtu for Mac requires Waqtu Premium, an auto-renewing subscription: Rp 29.000 per month or Rp 249.000 per year (prices in your currency are shown before you buy). New subscribers get a 1-week free trial; the subscription starts after the trial unless cancelled at least 24 hours before it ends. Signing in with your Waqtu account (Apple or Google) is optional; with it, the same subscription also unlocks Waqtu on iPhone, syncs your mutabaah across devices and opens Circles.
+JoyoSukmo Premium
+JoyoSukmo for Mac requires JoyoSukmo Premium, an auto-renewing subscription: Rp 29.000 per month or Rp 249.000 per year (prices in your currency are shown before you buy). New subscribers get a 1-week free trial; the subscription starts after the trial unless cancelled at least 24 hours before it ends. Signing in with your JoyoSukmo account (Apple or Google) is optional; with it, the same subscription also unlocks JoyoSukmo on iPhone, syncs your mutabaah across devices and opens Circles.
 
 Subscriptions renew automatically unless cancelled at least 24 hours before the end of the period. Payment is charged to your Apple ID and you can manage or cancel the subscription in your App Store account settings.
 Terms of use: https://getwaqtu.com/en/terms

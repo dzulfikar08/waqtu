@@ -21,9 +21,9 @@ A phone app requires you to _remember_ to open it. A menu bar app shows you the 
 - **Contextual** — You're already on your Mac for work. Prayer times live where you work.
 - **No friction** — Zero clicks to see prayer times. Information radiators work.
 
-## What Waqtu shows in the menu bar
+## What JoyoSukmo shows in the menu bar
 
-- A small icon with the Waqtu symbol
+- A small icon with the JoyoSukmo symbol
 - Click to see the full dropdown: next prayer countdown, today's prayer times, Hijri date, your location
 - Quick toggle for the reminder overlay
 - Settings and Quit buttons
@@ -32,7 +32,7 @@ The dropdown also shows your current location (city, country) and the Hijri date
 
 ## Beyond the menu bar
 
-Waqtu isn't just a menu bar counter. It also:
+JoyoSukmo isn't just a menu bar counter. It also:
 
 - Blocks your calendar during prayer times (Exchange, iCloud)
 - Shows a calm full-screen reminder when it's time for prayer
@@ -47,6 +47,6 @@ Waqtu isn't just a menu bar counter. It also:
     Free to try. macOS 12+. See your next prayer time without opening a single app.
   </p>
   <a href="/mac#download" className="neu-btn mt-4 inline-flex items-center gap-2 px-6 py-3 font-medium text-[var(--waqtu-bg)]">
-    Download Waqtu
+    Download JoyoSukmo
   </a>
 </div>

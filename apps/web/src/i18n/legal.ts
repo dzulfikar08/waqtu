@@ -36,7 +36,7 @@ const mail = `<a href="mailto:${SUPPORT_EMAIL}">${SUPPORT_EMAIL}</a>`;
 
 export const legalNav = {
   id: {
-    back: "Kembali ke Waqtu",
+    back: "Kembali ke JoyoSukmo",
     privacy: "Kebijakan privasi",
     terms: "Syarat layanan",
     support: "Bantuan",
@@ -44,7 +44,7 @@ export const legalNav = {
     switchLang: "en",
   },
   en: {
-    back: "Back to Waqtu",
+    back: "Back to JoyoSukmo",
     privacy: "Privacy policy",
     terms: "Terms of service",
     support: "Support",
@@ -60,12 +60,12 @@ export const legalPaths = {
 
 export const privacy: Record<LegalLocale, LegalDoc> = {
   id: {
-    title: "Kebijakan Privasi Waqtu",
+    title: "Kebijakan Privasi JoyoSukmo",
     description:
-      "Data apa yang disentuh Waqtu di aplikasi Mac, iPhone, Android, dan situs getwaqtu.com, ke mana perginya, berapa lama disimpan, dan cara menghapus akunmu.",
+      "Data apa yang disentuh JoyoSukmo di aplikasi Mac, iPhone, Android, dan situs getwaqtu.com, ke mana perginya, berapa lama disimpan, dan cara menghapus akunmu.",
     updatedLabel: "Terakhir diperbarui",
     intro: [
-      "Halaman ini berlaku untuk aplikasi Waqtu di Mac, iPhone, dan Android, situs getwaqtu.com, dan daftar tunggu. &quot;Kami&quot; berarti pengembang Waqtu. Kontak ada di bagian paling bawah.",
+      "Halaman ini berlaku untuk aplikasi JoyoSukmo di Mac, iPhone, dan Android, situs getwaqtu.com, dan daftar tunggu. &quot;Kami&quot; berarti pengembang JoyoSukmo. Kontak ada di bagian paling bawah.",
       "Ringkasnya: waktu sholat dihitung di perangkatmu, lokasimu tidak dikirim ke server kami, akun bersifat opsional, dan aplikasi tidak memuat iklan maupun SDK analitik. Rinciannya di bawah, termasuk hal-hal yang memang keluar dari perangkatmu.",
     ],
     sections: [
@@ -80,7 +80,7 @@ export const privacy: Record<LegalLocale, LegalDoc> = {
           "<strong>Rencana dan rekaman hafalan.</strong> Rencana hafalan dan rekaman bacaanmu hanya ada di ponsel ini. Rekaman dikecualikan dari cadangan (di iOS lewat penanda &quot;exclude from backup&quot;, di Android karena cadangan aplikasi dimatikan), jadi tidak ikut pindah ke ponsel baru. Tanda murojaah di daftar mutabaah tersinkron seperti item lain; isi bacaan dan rekamannya tidak.",
           "<strong>Muhasabah dan alat ibadah.</strong> Catatan muhasabah (jurnal refleksi harian: perasaan, nilai takwa, syukur, energi dan tekad, serta niatmu) tetap di basis data aplikasi di perangkat ini dan tidak dikirim ke mana pun kecuali kamu sendiri mengaktifkan &quot;Sinkronkan muhasabah ke cloud&quot; di Pengaturan (lihat bagian Sinkron muhasabah). Hitungan tasbih, doa favorit, dan progres bacaan dzikir dan Al-Ma'tsurat juga hanya di ponsel ini dan tidak ikut sinkron. Kompas kiblat membaca arah ponsel hanya selama layarnya terbuka (sistem memberikannya lewat izin lokasi); arah kiblat dihitung dari lokasi sholat yang tersimpan, dan tidak ada yang disimpan atau dikirim dari kompas. Yang tersinkron hanyalah centang dzikir pagi/petang atau hitungan tasbih yang kamu tambahkan sendiri ke daftar mutabaah, sama seperti item lain.",
           "<strong>Pengingat adzan dan halaqah.</strong> Dijadwalkan lokal di perangkat. Kami tidak memakai notifikasi push.",
-          "<strong>Isi kalender (Mac).</strong> Jika kamu mengizinkan, Waqtu menulis blok sholat ke kalendermu lewat EventKit. Isi kalendermu tidak dikirim ke server kami.",
+          "<strong>Isi kalender (Mac).</strong> Jika kamu mengizinkan, JoyoSukmo menulis blok sholat ke kalendermu lewat EventKit. Isi kalendermu tidak dikirim ke server kami.",
         ],
       },
       {
@@ -137,9 +137,9 @@ export const privacy: Record<LegalLocale, LegalDoc> = {
         heading: "Pembayaran dan Premium",
         items: [
           "<strong>App Store dan Google Play.</strong> Pembayaran diproses Apple atau Google; kami tidak melihat data kartumu. Server kami memverifikasi pembelian ke Apple atau Google dan menyimpan catatan hak Premium yang terhubung ke akunmu: sumber pembelian, ID produk, ID transaksi atau pesanan, lingkungan (produksi atau uji), waktu berakhir, dan status pengembalian dana.",
-          "<strong>Polar.</strong> Jika kamu berlangganan lewat checkout Polar yang dibuka dari aplikasi Waqtu saat sudah masuk, Polar memproses pembayaran dan menerima email dan namamu. Kami menyimpan catatan langganan itu di akunmu beserta referensi pelanggan Polar.",
+          "<strong>Polar.</strong> Jika kamu berlangganan lewat checkout Polar yang dibuka dari aplikasi JoyoSukmo saat sudah masuk, Polar memproses pembayaran dan menerima email dan namamu. Kami menyimpan catatan langganan itu di akunmu beserta referensi pelanggan Polar.",
           "<strong>Mac, Mac App Store.</strong> Pembelian ditangani Apple.",
-          "Satu langganan Premium berlaku di semua perangkat tempat kamu masuk dengan akun Waqtu yang sama, termasuk Mac versi unduhan langsung.",
+          "Satu langganan Premium berlaku di semua perangkat tempat kamu masuk dengan akun JoyoSukmo yang sama, termasuk Mac versi unduhan langsung.",
         ],
       },
       {
@@ -195,7 +195,7 @@ export const privacy: Record<LegalLocale, LegalDoc> = {
       {
         heading: "Anak-anak",
         paragraphs: [
-          "Waqtu tidak ditujukan untuk anak di bawah 13 tahun, dan kami tidak sengaja mengumpulkan data pribadi mereka.",
+          "JoyoSukmo tidak ditujukan untuk anak di bawah 13 tahun, dan kami tidak sengaja mengumpulkan data pribadi mereka.",
         ],
       },
       {
@@ -211,12 +211,12 @@ export const privacy: Record<LegalLocale, LegalDoc> = {
     ],
   },
   en: {
-    title: "Waqtu Privacy Policy",
+    title: "JoyoSukmo Privacy Policy",
     description:
-      "What data Waqtu touches in the Mac, iPhone and Android apps and on getwaqtu.com, where it goes, how long we keep it, and how to delete your account.",
+      "What data JoyoSukmo touches in the Mac, iPhone and Android apps and on getwaqtu.com, where it goes, how long we keep it, and how to delete your account.",
     updatedLabel: "Last updated",
     intro: [
-      "This page covers the Waqtu apps for Mac, iPhone and Android, the getwaqtu.com website, and the waitlist. &quot;We&quot; means the developer of Waqtu. Contact details are at the bottom.",
+      "This page covers the JoyoSukmo apps for Mac, iPhone and Android, the getwaqtu.com website, and the waitlist. &quot;We&quot; means the developer of JoyoSukmo. Contact details are at the bottom.",
       "In short: prayer times are calculated on your device, your location is not sent to our servers, an account is optional, and the apps contain no ads or analytics SDKs. The details follow, including the things that do leave your device.",
     ],
     sections: [
@@ -231,7 +231,7 @@ export const privacy: Record<LegalLocale, LegalDoc> = {
           "<strong>Hafalan plans and recordings.</strong> Your memorization plans and recitation recordings exist only on this phone. Recordings are excluded from backups (on iOS through the &quot;exclude from backup&quot; flag, on Android because app backup is turned off), so they do not move to a new phone. The murojaah tick in your checklist syncs like any other item; the recitation and recordings do not.",
           "<strong>Muhasabah and the worship tools.</strong> Your muhasabah notes (the daily reflection journal: feelings, your taqwa, gratitude, energy and resolve ratings, and your intentions) stay in the app's database on this device and are not sent anywhere unless you yourself turn on &quot;Sync muhasabah to the cloud&quot; in Settings (see the Muhasabah sync section). The tasbih count, favourite duas, and your progress through the dhikr and Al-Ma'thurat also stay on this phone and are not synced. The qibla compass reads the phone's heading only while its screen is open (the system serves it under the location permission); the qibla is calculated from your saved prayer location, and nothing from the compass is stored or sent. Only the morning/evening dhikr tick, or a tasbih count you add yourself to a checklist item, syncs, like any other checklist item.",
           "<strong>Adhan and halaqah reminders.</strong> Scheduled locally on the device. We do not use push notifications.",
-          "<strong>Calendar content (Mac).</strong> If you allow it, Waqtu writes prayer blocks to your calendar through EventKit. Your calendar content is not sent to our servers.",
+          "<strong>Calendar content (Mac).</strong> If you allow it, JoyoSukmo writes prayer blocks to your calendar through EventKit. Your calendar content is not sent to our servers.",
         ],
       },
       {
@@ -288,9 +288,9 @@ export const privacy: Record<LegalLocale, LegalDoc> = {
         heading: "Payments and Premium",
         items: [
           "<strong>App Store and Google Play.</strong> Apple or Google processes the payment; we never see your card details. Our server verifies the purchase with Apple or Google and stores an entitlement record linked to your account: purchase source, product ID, transaction or order ID, environment (production or test), expiry time, and refund status.",
-          "<strong>Polar.</strong> If you subscribe through a Polar checkout opened from a signed-in Waqtu app, Polar processes the payment and receives your email and name. We store that subscription record on your account along with the Polar customer reference.",
+          "<strong>Polar.</strong> If you subscribe through a Polar checkout opened from a signed-in JoyoSukmo app, Polar processes the payment and receives your email and name. We store that subscription record on your account along with the Polar customer reference.",
           "<strong>Mac, Mac App Store.</strong> Apple handles the purchase.",
-          "One Premium subscription works on every device where you sign in with the same Waqtu account, including the direct-download Mac app.",
+          "One Premium subscription works on every device where you sign in with the same JoyoSukmo account, including the direct-download Mac app.",
         ],
       },
       {
@@ -346,7 +346,7 @@ export const privacy: Record<LegalLocale, LegalDoc> = {
       {
         heading: "Children",
         paragraphs: [
-          "Waqtu is not directed to children under 13, and we do not knowingly collect their personal information.",
+          "JoyoSukmo is not directed to children under 13, and we do not knowingly collect their personal information.",
         ],
       },
       {
@@ -365,12 +365,12 @@ export const privacy: Record<LegalLocale, LegalDoc> = {
 
 export const terms: Record<LegalLocale, LegalDoc> = {
   id: {
-    title: "Syarat Layanan Waqtu",
+    title: "Syarat Layanan JoyoSukmo",
     description:
-      "Syarat memakai Waqtu di Mac, iPhone, dan Android: langganan Premium, perpanjangan otomatis, pembatalan lewat toko, Premium di Mac lewat akun Waqtu, dan aturan Lingkaran.",
+      "Syarat memakai JoyoSukmo di Mac, iPhone, dan Android: langganan Premium, perpanjangan otomatis, pembatalan lewat toko, Premium di Mac lewat akun JoyoSukmo, dan aturan Lingkaran.",
     updatedLabel: "Terakhir diperbarui",
     intro: [
-      'Dengan mengunduh atau memakai Waqtu (aplikasi Mac, iPhone, atau Android) kamu menyetujui syarat ini. Kalau tidak setuju, jangan pakai aplikasinya. Cara kami menangani datamu dijelaskan di <a href="/privacy">Kebijakan Privasi</a>.',
+      'Dengan mengunduh atau memakai JoyoSukmo (aplikasi Mac, iPhone, atau Android) kamu menyetujui syarat ini. Kalau tidak setuju, jangan pakai aplikasinya. Cara kami menangani datamu dijelaskan di <a href="/privacy">Kebijakan Privasi</a>.',
     ],
     sections: [
       {
@@ -387,15 +387,15 @@ export const terms: Record<LegalLocale, LegalDoc> = {
           "Langganan diperpanjang otomatis kecuali kamu membatalkannya paling lambat 24 jam sebelum periode berjalan berakhir. Akunmu ditagih untuk perpanjangan dalam 24 jam sebelum periode berakhir, dengan harga periode yang sama.",
           "Kamu membatalkan dan mengelola langganan di toko, bukan lewat kami: di iPhone lewat Pengaturan, nama kamu, Langganan; di Android lewat Google Play, Pembayaran dan langganan, Langganan. Setelah dibatalkan, Premium tetap aktif sampai periode yang sudah dibayar habis.",
           "Pengembalian dana ditangani Apple atau Google sesuai kebijakan mereka. Kami tidak bisa memproses pengembalian untuk pembelian lewat toko. Jika toko mengembalikan dana, Premium untuk transaksi itu berakhir.",
-          "Pulihkan pembelian lewat tombol Pulihkan pembelian di layar Premium. Masuk ke akun Waqtu dulu agar langganan terhubung ke akunmu dan berlaku di semua perangkat.",
+          "Pulihkan pembelian lewat tombol Pulihkan pembelian di layar Premium. Masuk ke akun JoyoSukmo dulu agar langganan terhubung ke akunmu dan berlaku di semua perangkat.",
         ],
       },
       {
-        heading: "Waqtu untuk Mac",
+        heading: "JoyoSukmo untuk Mac",
         items: [
-          "Waqtu untuk Mac yang diunduh langsung bisa dicoba gratis. Premium di Mac berasal dari akun Waqtu dengan langganan aktif: berlangganan di iPhone atau Android, lalu masuk dengan akun yang sama di Mac.",
+          "JoyoSukmo untuk Mac yang diunduh langsung bisa dicoba gratis. Premium di Mac berasal dari akun JoyoSukmo dengan langganan aktif: berlangganan di iPhone atau Android, lalu masuk dengan akun yang sama di Mac.",
           "Jangan membongkar aplikasi atau menghindari pemeriksaan Premium.",
-          "Versi Mac App Store dibeli dan dikelola lewat Apple, dengan syarat toko Apple. Langganan di sana juga berlaku di perangkat lain lewat akun Waqtu-mu.",
+          "Versi Mac App Store dibeli dan dikelola lewat Apple, dengan syarat toko Apple. Langganan di sana juga berlaku di perangkat lain lewat akun JoyoSukmo-mu.",
         ],
       },
       {
@@ -419,25 +419,25 @@ export const terms: Record<LegalLocale, LegalDoc> = {
       {
         heading: "Akurasi waktu sholat",
         paragraphs: [
-          "Waqtu menghitung waktu sholat dengan metode hisab yang dikenal, tetapi kami tidak menjamin ketepatannya sampai ke menit. Untuk hal yang bergantung pada ketepatan, seperti mulai dan berakhirnya puasa, cocokkan dengan masjid atau otoritas setempat. Kamu bisa mengatur metode dan koreksi menit di aplikasi.",
+          "JoyoSukmo menghitung waktu sholat dengan metode hisab yang dikenal, tetapi kami tidak menjamin ketepatannya sampai ke menit. Untuk hal yang bergantung pada ketepatan, seperti mulai dan berakhirnya puasa, cocokkan dengan masjid atau otoritas setempat. Kamu bisa mengatur metode dan koreksi menit di aplikasi.",
         ],
       },
       {
         heading: "Hak kekayaan intelektual",
         paragraphs: [
-          "Aplikasi, tampilan, nama, dan logo Waqtu dimiliki pengembang Waqtu. Beberapa bagian kode dirilis di bawah lisensi sumber terbuka yang tercantum di repositori; lisensi itu berlaku untuk kode tersebut. Kiriman yang kamu tulis di Lingkaran tetap milikmu; kamu mengizinkan kami menyimpan dan menampilkannya kepada anggota lingkaranmu agar fitur ini berjalan.",
+          "Aplikasi, tampilan, nama, dan logo JoyoSukmo dimiliki pengembang JoyoSukmo. Beberapa bagian kode dirilis di bawah lisensi sumber terbuka yang tercantum di repositori; lisensi itu berlaku untuk kode tersebut. Kiriman yang kamu tulis di Lingkaran tetap milikmu; kamu mengizinkan kami menyimpan dan menampilkannya kepada anggota lingkaranmu agar fitur ini berjalan.",
         ],
       },
       {
         heading: "Tanpa jaminan",
         paragraphs: [
-          "Waqtu disediakan &quot;apa adanya&quot; tanpa jaminan apa pun, tersurat maupun tersirat, termasuk jaminan kelayakan untuk diperdagangkan atau kecocokan untuk tujuan tertentu. Sejauh diizinkan hukum, pengembang tidak bertanggung jawab atas kerugian tidak langsung atau kerusakan yang timbul dari pemakaian aplikasi. Fitur dan layanan server bisa berubah atau berhenti; kalau fitur Premium yang sudah kamu bayar dihentikan, kami akan memberi tahu di aplikasi atau lewat email.",
+          "JoyoSukmo disediakan &quot;apa adanya&quot; tanpa jaminan apa pun, tersurat maupun tersirat, termasuk jaminan kelayakan untuk diperdagangkan atau kecocokan untuk tujuan tertentu. Sejauh diizinkan hukum, pengembang tidak bertanggung jawab atas kerugian tidak langsung atau kerusakan yang timbul dari pemakaian aplikasi. Fitur dan layanan server bisa berubah atau berhenti; kalau fitur Premium yang sudah kamu bayar dihentikan, kami akan memberi tahu di aplikasi atau lewat email.",
         ],
       },
       {
         heading: "Penghentian",
         paragraphs: [
-          "Kamu bisa berhenti memakai Waqtu kapan saja. Kami bisa menghentikan akses ke akun yang melanggar syarat ini.",
+          "Kamu bisa berhenti memakai JoyoSukmo kapan saja. Kami bisa menghentikan akses ke akun yang melanggar syarat ini.",
         ],
       },
       {
@@ -457,12 +457,12 @@ export const terms: Record<LegalLocale, LegalDoc> = {
     ],
   },
   en: {
-    title: "Waqtu Terms of Service",
+    title: "JoyoSukmo Terms of Service",
     description:
-      "Terms for using Waqtu on Mac, iPhone and Android: Premium subscriptions, auto-renewal, cancelling through the store, Premium on the Mac through your Waqtu account, and Circles rules.",
+      "Terms for using JoyoSukmo on Mac, iPhone and Android: Premium subscriptions, auto-renewal, cancelling through the store, Premium on the Mac through your JoyoSukmo account, and Circles rules.",
     updatedLabel: "Last updated",
     intro: [
-      'By downloading or using Waqtu (the Mac, iPhone or Android app) you agree to these terms. If you do not agree, do not use the app. How we handle your data is described in the <a href="/en/privacy">Privacy Policy</a>.',
+      'By downloading or using JoyoSukmo (the Mac, iPhone or Android app) you agree to these terms. If you do not agree, do not use the app. How we handle your data is described in the <a href="/en/privacy">Privacy Policy</a>.',
     ],
     sections: [
       {
@@ -479,15 +479,15 @@ export const terms: Record<LegalLocale, LegalDoc> = {
           "The subscription renews automatically unless you cancel it at least 24 hours before the current period ends. Your account is charged for renewal within 24 hours before the period ends, at the price of the same period.",
           "You cancel and manage the subscription in the store, not through us: on iPhone in Settings, your name, Subscriptions; on Android in Google Play, Payments and subscriptions, Subscriptions. After you cancel, Premium stays active until the paid period ends.",
           "Refunds are handled by Apple or Google under their policies. We cannot process refunds for store purchases. If the store refunds a purchase, Premium for that transaction ends.",
-          "Restore purchases with the Restore purchases button on the Premium screen. Sign in to your Waqtu account first so the subscription is linked to it and applies on all your devices.",
+          "Restore purchases with the Restore purchases button on the Premium screen. Sign in to your JoyoSukmo account first so the subscription is linked to it and applies on all your devices.",
         ],
       },
       {
-        heading: "Waqtu for Mac",
+        heading: "JoyoSukmo for Mac",
         items: [
-          "Waqtu for Mac downloaded directly can be tried for free. Premium on the Mac comes from a Waqtu account with an active subscription: subscribe on iPhone or Android, then sign in with the same account on the Mac.",
+          "JoyoSukmo for Mac downloaded directly can be tried for free. Premium on the Mac comes from a JoyoSukmo account with an active subscription: subscribe on iPhone or Android, then sign in with the same account on the Mac.",
           "Do not reverse engineer the app or bypass the Premium check.",
-          "The Mac App Store version is bought and managed through Apple, under Apple's store terms. A subscription there also applies on your other devices through your Waqtu account.",
+          "The Mac App Store version is bought and managed through Apple, under Apple's store terms. A subscription there also applies on your other devices through your JoyoSukmo account.",
         ],
       },
       {
@@ -509,25 +509,25 @@ export const terms: Record<LegalLocale, LegalDoc> = {
       {
         heading: "Prayer time accuracy",
         paragraphs: [
-          "Waqtu calculates prayer times with recognized methods, but we do not guarantee minute-level accuracy. For anything that depends on precision, such as the start and end of a fast, check with your local mosque or authority. You can set the method and minute offsets in the app.",
+          "JoyoSukmo calculates prayer times with recognized methods, but we do not guarantee minute-level accuracy. For anything that depends on precision, such as the start and end of a fast, check with your local mosque or authority. You can set the method and minute offsets in the app.",
         ],
       },
       {
         heading: "Intellectual property",
         paragraphs: [
-          "The app, its look, name and logo belong to the developer of Waqtu. Parts of the code are released under the open-source licenses listed in the repository; those licenses apply to that code. Posts you write in Circles remain yours; you allow us to store them and show them to the members of your circle so the feature works.",
+          "The app, its look, name and logo belong to the developer of JoyoSukmo. Parts of the code are released under the open-source licenses listed in the repository; those licenses apply to that code. Posts you write in Circles remain yours; you allow us to store them and show them to the members of your circle so the feature works.",
         ],
       },
       {
         heading: "No warranty",
         paragraphs: [
-          "Waqtu is provided &quot;as is&quot; without warranty of any kind, express or implied, including merchantability and fitness for a particular purpose. To the extent the law allows, the developer is not liable for indirect loss or damage arising from use of the app. Features and server services can change or stop; if a Premium feature you paid for is discontinued, we will say so in the app or by email.",
+          "JoyoSukmo is provided &quot;as is&quot; without warranty of any kind, express or implied, including merchantability and fitness for a particular purpose. To the extent the law allows, the developer is not liable for indirect loss or damage arising from use of the app. Features and server services can change or stop; if a Premium feature you paid for is discontinued, we will say so in the app or by email.",
         ],
       },
       {
         heading: "Termination",
         paragraphs: [
-          "You can stop using Waqtu at any time. We may end access to an account that breaks these terms.",
+          "You can stop using JoyoSukmo at any time. We may end access to an account that breaks these terms.",
         ],
       },
       {
@@ -550,9 +550,9 @@ export const terms: Record<LegalLocale, LegalDoc> = {
 
 export const support: Record<LegalLocale, SupportDoc> = {
   id: {
-    title: "Bantuan Waqtu",
+    title: "Bantuan JoyoSukmo",
     description:
-      "Hubungi Waqtu dan temukan jawaban untuk pertanyaan umum: menghapus akun, membatalkan langganan, notifikasi adzan, Premium di Mac, dan Lingkaran.",
+      "Hubungi JoyoSukmo dan temukan jawaban untuk pertanyaan umum: menghapus akun, membatalkan langganan, notifikasi adzan, Premium di Mac, dan Lingkaran.",
     intro:
       "Tanya langsung lewat email. Jawaban untuk pertanyaan yang paling sering datang ada di bawah.",
     contactHeading: "Hubungi kami",
@@ -570,22 +570,22 @@ export const support: Record<LegalLocale, SupportDoc> = {
       {
         question: "Bagaimana cara membatalkan langganan Premium?",
         answer:
-          "Lewat toko tempat kamu membeli. iPhone: Pengaturan, namamu, Langganan, Waqtu. Android: Google Play, Pembayaran dan langganan, Langganan, Waqtu. Aplikasi juga punya tombol Kelola langganan di layar Premium. Menghapus akun Waqtu tidak membatalkan langganan.",
+          "Lewat toko tempat kamu membeli. iPhone: Pengaturan, namamu, Langganan, JoyoSukmo. Android: Google Play, Pembayaran dan langganan, Langganan, JoyoSukmo. Aplikasi juga punya tombol Kelola langganan di layar Premium. Menghapus akun JoyoSukmo tidak membatalkan langganan.",
       },
       {
         question: "Pembelianku tidak terdeteksi.",
         answer:
-          "Masuk ke akun Waqtu di Pengaturan, buka layar Premium, lalu ketuk Pulihkan pembelian. Pastikan kamu memakai akun Apple atau Google yang sama dengan saat membeli.",
+          "Masuk ke akun JoyoSukmo di Pengaturan, buka layar Premium, lalu ketuk Pulihkan pembelian. Pastikan kamu memakai akun Apple atau Google yang sama dengan saat membeli.",
       },
       {
         question: "Bagaimana mendapat Premium di Mac?",
         answer:
-          "Berlangganan di iPhone atau Android (atau di edisi Mac App Store), lalu masuk dengan akun Waqtu yang sama di aplikasi Mac. Satu langganan berlaku di semua perangkatmu.",
+          "Berlangganan di iPhone atau Android (atau di edisi Mac App Store), lalu masuk dengan akun JoyoSukmo yang sama di aplikasi Mac. Satu langganan berlaku di semua perangkatmu.",
       },
       {
         question: "Notifikasi adzan tidak berbunyi tepat waktu.",
         answer:
-          "Cek izin notifikasi di Pengaturan aplikasi. Di Android, aktifkan juga izin alarm tepat waktu (baris yang muncul di Pengaturan Waqtu), dan keluarkan Waqtu dari penghemat baterai ketat jika ponselmu mematikan aplikasi di latar belakang.",
+          "Cek izin notifikasi di Pengaturan aplikasi. Di Android, aktifkan juga izin alarm tepat waktu (baris yang muncul di Pengaturan JoyoSukmo), dan keluarkan JoyoSukmo dari penghemat baterai ketat jika ponselmu mematikan aplikasi di latar belakang.",
       },
       {
         question: "Waktu sholat berbeda beberapa menit dari masjid saya.",
@@ -620,9 +620,9 @@ export const support: Record<LegalLocale, SupportDoc> = {
     ],
   },
   en: {
-    title: "Waqtu Support",
+    title: "JoyoSukmo Support",
     description:
-      "Contact Waqtu and find answers to common questions: deleting your account, cancelling a subscription, adhan notifications, Premium on the Mac and Circles.",
+      "Contact JoyoSukmo and find answers to common questions: deleting your account, cancelling a subscription, adhan notifications, Premium on the Mac and Circles.",
     intro: "Ask by email. Answers to the questions that come up most often are below.",
     contactHeading: "Contact us",
     contactBody:
@@ -639,22 +639,22 @@ export const support: Record<LegalLocale, SupportDoc> = {
       {
         question: "How do I cancel my Premium subscription?",
         answer:
-          "In the store where you bought it. iPhone: Settings, your name, Subscriptions, Waqtu. Android: Google Play, Payments and subscriptions, Subscriptions, Waqtu. The app also has a Manage subscription button on the Premium screen. Deleting your Waqtu account does not cancel the subscription.",
+          "In the store where you bought it. iPhone: Settings, your name, Subscriptions, JoyoSukmo. Android: Google Play, Payments and subscriptions, Subscriptions, JoyoSukmo. The app also has a Manage subscription button on the Premium screen. Deleting your JoyoSukmo account does not cancel the subscription.",
       },
       {
         question: "My purchase is not showing up.",
         answer:
-          "Sign in to your Waqtu account in Settings, open the Premium screen, and tap Restore purchases. Make sure you use the same Apple or Google account you bought with.",
+          "Sign in to your JoyoSukmo account in Settings, open the Premium screen, and tap Restore purchases. Make sure you use the same Apple or Google account you bought with.",
       },
       {
         question: "How do I get Premium on my Mac?",
         answer:
-          "Subscribe on iPhone or Android (or in the Mac App Store edition), then sign in with the same Waqtu account in the Mac app. One subscription works on all your devices.",
+          "Subscribe on iPhone or Android (or in the Mac App Store edition), then sign in with the same JoyoSukmo account in the Mac app. One subscription works on all your devices.",
       },
       {
         question: "Adhan notifications do not ring on time.",
         answer:
-          "Check notification permission in the app's Settings. On Android, also allow exact alarms (the row that appears in Waqtu's Settings), and take Waqtu out of strict battery saving if your phone kills background apps.",
+          "Check notification permission in the app's Settings. On Android, also allow exact alarms (the row that appears in JoyoSukmo's Settings), and take JoyoSukmo out of strict battery saving if your phone kills background apps.",
       },
       {
         question: "Prayer times differ by a few minutes from my mosque.",

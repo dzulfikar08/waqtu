@@ -211,13 +211,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Joining and writing in circles needs Waqtu Premium."
+            "value" : "Joining and writing in circles needs JoyoSukmo Premium."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bergabung dan menulis di lingkaran perlu Waqtu Premium."
+            "value" : "Bergabung dan menulis di lingkaran perlu JoyoSukmo Premium."
           }
         }
       }
@@ -614,13 +614,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No circle yet. Join one from the Waqtu app on your phone."
+            "value" : "No circle yet. Join one from the JoyoSukmo app on your phone."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Belum ada lingkaran. Gabung dari aplikasi Waqtu di ponselmu."
+            "value" : "Belum ada lingkaran. Gabung dari aplikasi JoyoSukmo di ponselmu."
           }
         }
       }
@@ -886,13 +886,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "This feature is part of Waqtu Premium."
+            "value" : "This feature is part of JoyoSukmo Premium."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fitur ini ada di Waqtu Premium."
+            "value" : "Fitur ini ada di JoyoSukmo Premium."
           }
         }
       }
@@ -1090,13 +1090,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pick your anonymous name and join a circle in the Waqtu app on your phone first; your circles then show here."
+            "value" : "Pick your anonymous name and join a circle in the JoyoSukmo app on your phone first; your circles then show here."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pilih nama samaran dan gabung lingkaran di aplikasi Waqtu di ponselmu dulu; lingkaranmu lalu tampil di sini."
+            "value" : "Pilih nama samaran dan gabung lingkaran di aplikasi JoyoSukmo di ponselmu dulu; lingkaranmu lalu tampil di sini."
           }
         }
       }

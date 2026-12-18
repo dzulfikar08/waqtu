@@ -53,7 +53,7 @@ In addition to the method, there's the Asr timing difference:
 
 ## How to match your local mosque
 
-In Waqtu, you can:
+In JoyoSukmo, you can:
 
 1. Select the calculation method your mosque uses (Settings → Prayer Times)
 2. Choose Shafi or Hanafi for Asr
@@ -64,10 +64,10 @@ The minute offsets are the most practical feature — no matter which method you
 <div class="neu-card p-6 mt-10">
   <p class="font-medium text-[var(--waqtu-text)]">12 calculation methods, fully customizable</p>
   <p class="mt-2 text-sm text-[var(--waqtu-muted)]">
-    Waqtu supports MWL, ISNA, Egyptian, Umm al-Qura, Karachi, Moonsighting Committee,
+    JoyoSukmo supports MWL, ISNA, Egyptian, Umm al-Qura, Karachi, Moonsighting Committee,
     Dubai, Kuwait, Qatar, Singapore, Tehran, Turkey, and custom angle settings.
   </p>
   <a href="/mac#download" class="neu-btn mt-4 inline-flex items-center gap-2 px-6 py-3 font-medium text-[var(--waqtu-bg)]">
-    Download Waqtu
+    Download JoyoSukmo
   </a>
 </div>

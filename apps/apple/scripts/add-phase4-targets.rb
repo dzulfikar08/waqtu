@@ -126,7 +126,7 @@ ios_target = project.new_target(
 configure_target(ios_target, :ios, {
   'PRODUCT_BUNDLE_IDENTIFIER' => 'dat.waqtu.ios',
   'PRODUCT_NAME' => 'waqtu-ios',
-  'INFOPLIST_KEY_CFBundleDisplayName' => 'Waqtu',
+  'INFOPLIST_KEY_CFBundleDisplayName' => 'JoyoSukmo',
   'INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents' => 'YES',
   'INFOPLIST_KEY_UILaunchScreen_Generation' => 'YES',
   'INFOPLIST_KEY_UISupportedInterfaceOrientations' => 'UIInterfaceOrientationPortrait',
@@ -149,7 +149,7 @@ ios_widget = project.new_target(
 configure_target(ios_widget, :widget_ios, {
   'PRODUCT_BUNDLE_IDENTIFIER' => 'dat.waqtu.ios.widget',
   'PRODUCT_NAME' => 'waqtu-widget',
-  'INFOPLIST_KEY_CFBundleDisplayName' => 'Waqtu Widget',
+  'INFOPLIST_KEY_CFBundleDisplayName' => 'JoyoSukmo Widget',
   'INFOPLIST_KEY_NSExtension' => {
     'NSExtensionPointIdentifier' => 'com.apple.widgetkit-extension'
   },
@@ -173,7 +173,7 @@ watch_target = project.new_target(
 configure_target(watch_target, :watchos, {
   'PRODUCT_BUNDLE_IDENTIFIER' => 'dat.waqtu.watch',
   'PRODUCT_NAME' => 'waqtu-watch',
-  'INFOPLIST_KEY_CFBundleDisplayName' => 'Waqtu',
+  'INFOPLIST_KEY_CFBundleDisplayName' => 'JoyoSukmo',
   'INFOPLIST_KEY_UISupportedInterfaceOrientations' => 'UIInterfaceOrientationPortrait',
   'INFOPLIST_KEY_WKCompanionAppBundleIdentifier' => 'dat.waqtu.ios',
   'CURRENT_PROJECT_VERSION' => '1',
@@ -195,7 +195,7 @@ mac_widget = project.new_target(
 configure_target(mac_widget, :widget_macos, {
   'PRODUCT_BUNDLE_IDENTIFIER' => 'dat.waqtu.mac-widget',
   'PRODUCT_NAME' => 'waqtu-mac-widget',
-  'INFOPLIST_KEY_CFBundleDisplayName' => 'Waqtu Widget',
+  'INFOPLIST_KEY_CFBundleDisplayName' => 'JoyoSukmo Widget',
   'INFOPLIST_KEY_NSExtension' => {
     'NSExtensionPointIdentifier' => 'com.apple.widgetkit-extension'
   },

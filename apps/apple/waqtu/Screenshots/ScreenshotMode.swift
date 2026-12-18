@@ -338,15 +338,15 @@ enum ScreenshotMode {
         case (3, .id): return Caption(title: "Jadwal imsakiyah Ramadan di kotamu", subtitle: "Imsak, berbuka, dan semua waktu sholat sebulan penuh")
         case (4, .en): return Caption(title: "Calculated the way your mosque does", subtitle: "Kemenag RI, Muslim World League, Umm al-Qura and more")
         case (4, .id): return Caption(title: "Sesuai metode perhitungan masjidmu", subtitle: "Kemenag RI, Muslim World League, Umm al-Qura, dan lainnya")
-        case (_, .en): return Caption(title: "One subscription for Mac and iPhone", subtitle: "Waqtu Premium, with sync across your devices")
-        case (_, .id): return Caption(title: "Satu langganan untuk Mac dan iPhone", subtitle: "Waqtu Premium, tersinkron di semua perangkatmu")
+        case (_, .en): return Caption(title: "One subscription for Mac and iPhone", subtitle: "JoyoSukmo Premium, with sync across your devices")
+        case (_, .id): return Caption(title: "Satu langganan untuk Mac dan iPhone", subtitle: "JoyoSukmo Premium, tersinkron di semua perangkatmu")
         }
     }
 
     private static func reviewCaption(_ language: Language) -> Caption {
         switch language {
-        case .en: return Caption(title: "Waqtu Premium", subtitle: "Auto-renewing subscription, monthly or yearly, with a 1-week free trial")
-        case .id: return Caption(title: "Waqtu Premium", subtitle: "Langganan perpanjangan otomatis, bulanan atau tahunan, dengan uji coba gratis 1 minggu")
+        case .en: return Caption(title: "JoyoSukmo Premium", subtitle: "Auto-renewing subscription, monthly or yearly, with a 1-week free trial")
+        case .id: return Caption(title: "JoyoSukmo Premium", subtitle: "Langganan perpanjangan otomatis, bulanan atau tahunan, dengan uji coba gratis 1 minggu")
         }
     }
 

@@ -303,7 +303,7 @@ struct MacPrayerWidget: Widget {
         ) { entry in
             MacPrayerWidgetView(entry: entry)
         }
-        .configurationDisplayName("Waqtu Prayer Times")
+        .configurationDisplayName("JoyoSukmo Prayer Times")
         .description("Next prayer countdown, daily timeline, and weekly streak.")
         .supportedFamilies([.systemSmall, .systemMedium, .systemLarge])
     }

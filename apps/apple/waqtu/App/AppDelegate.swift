@@ -128,7 +128,7 @@ extension AppDelegate: SPUUpdaterDelegate, SPUStandardUserDriverDelegate {
             NSApp.dockTile.badgeLabel = "1"
             let content = UNMutableNotificationContent()
             content.title = String(localized: "Update available")
-            content.body = String(localized: "Waqtu \(update.displayVersionString) is ready to install")
+            content.body = String(localized: "JoyoSukmo \(update.displayVersionString) is ready to install")
             let request = UNNotificationRequest(identifier: updateNotificationIdentifier, content: content, trigger: nil)
             UNUserNotificationCenter.current().add(request)
         }

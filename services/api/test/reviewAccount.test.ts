@@ -53,7 +53,7 @@ describe("reviewer email sign-in", () => {
     const res = await signIn("Review@Example.test", "correct horse battery");
     expect(res.status).toBe(200);
     const body = (await res.json()) as { token: string; user: { email: string; name: string } };
-    expect(body.user).toMatchObject({ email: "review@example.test", name: "Waqtu Review" });
+    expect(body.user).toMatchObject({ email: "review@example.test", name: "JoyoSukmo Review" });
     expect(body.token).toBeTruthy();
 
     const entitlement = await api("/v1/entitlement", { headers: { cookie: sessionCookie(res) } });

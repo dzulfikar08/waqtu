@@ -987,7 +987,7 @@
 				DEVELOPMENT_TEAM = F6Q6UFUK69;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = "ios-widget/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "Waqtu Widget";
+				INFOPLIST_KEY_CFBundleDisplayName = "JoyoSukmo Widget";
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = dat.waqtu.ios.widget;
@@ -1013,8 +1013,8 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = F6Q6UFUK69;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = Waqtu;
-				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Waqtu uses your location to calculate accurate prayer times.";
+				INFOPLIST_KEY_CFBundleDisplayName = JoyoSukmo;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "JoyoSukmo uses your location to calculate accurate prayer times.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -1045,7 +1045,7 @@
 				DEVELOPMENT_TEAM = F6Q6UFUK69;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = "ios-widget/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "Waqtu Widget";
+				INFOPLIST_KEY_CFBundleDisplayName = "JoyoSukmo Widget";
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = dat.waqtu.ios.widget;
@@ -1069,7 +1069,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = F6Q6UFUK69;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = Waqtu;
+				INFOPLIST_KEY_CFBundleDisplayName = JoyoSukmo;
 				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = dat.waqtu.ios;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = dat.waqtu.ios.watch;
@@ -1094,7 +1094,7 @@
 				DEVELOPMENT_TEAM = F6Q6UFUK69;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = "macos-widget/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "Waqtu Widget";
+				INFOPLIST_KEY_CFBundleDisplayName = "JoyoSukmo Widget";
 				MACOSX_DEPLOYMENT_TARGET = 15.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "dat.waqtu.mac-widget";
@@ -1116,7 +1116,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = F6Q6UFUK69;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = Waqtu;
+				INFOPLIST_KEY_CFBundleDisplayName = JoyoSukmo;
 				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = dat.waqtu.ios;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = dat.waqtu.ios.watch;
@@ -1160,7 +1160,7 @@
 				DEVELOPMENT_TEAM = F6Q6UFUK69;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = "macos-widget/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "Waqtu Widget";
+				INFOPLIST_KEY_CFBundleDisplayName = "JoyoSukmo Widget";
 				MACOSX_DEPLOYMENT_TARGET = 15.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "dat.waqtu.mac-widget";
@@ -1185,13 +1185,13 @@
 				DEVELOPMENT_TEAM = F6Q6UFUK69;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = Waqtu;
+				INFOPLIST_KEY_CFBundleDisplayName = JoyoSukmo;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
 				INFOPLIST_KEY_LSUIElement = YES;
-				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Waqtu creates daily prayer blocks in your calendar so Outlook and Teams show you as busy during prayer times. Full access is required to add and remove these events.";
-				INFOPLIST_KEY_NSCalendarsUsageDescription = "Waqtu creates daily prayer blocks in your calendar so Outlook and Teams show you as busy during prayer times.";
-				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Waqtu needs your location to calculate accurate prayer times.";
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "JoyoSukmo creates daily prayer blocks in your calendar so Outlook and Teams show you as busy during prayer times. Full access is required to add and remove these events.";
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "JoyoSukmo creates daily prayer blocks in your calendar so Outlook and Teams show you as busy during prayer times.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "JoyoSukmo needs your location to calculate accurate prayer times.";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -1341,10 +1341,10 @@
 				DEVELOPMENT_TEAM = F6Q6UFUK69;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = Waqtu;
-				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Waqtu creates daily prayer blocks in your calendar so Outlook and Teams show you as busy during prayer times. Full access is required to add and remove these events.";
-				INFOPLIST_KEY_NSCalendarsUsageDescription = "Waqtu creates daily prayer blocks in your calendar so Outlook and Teams show you as busy during prayer times.";
-				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Waqtu needs your location to calculate accurate prayer times.";
+				INFOPLIST_KEY_CFBundleDisplayName = JoyoSukmo;
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "JoyoSukmo creates daily prayer blocks in your calendar so Outlook and Teams show you as busy during prayer times. Full access is required to add and remove these events.";
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "JoyoSukmo creates daily prayer blocks in your calendar so Outlook and Teams show you as busy during prayer times.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "JoyoSukmo needs your location to calculate accurate prayer times.";
 				INFOPLIST_KEY_SUFeedURL = "https://dl.getwaqtu.com/appcast.xml";
 				INFOPLIST_KEY_SUPublicEDKey = "l6zN4BLoja02J3sqJTs2CQRDWNmUId9ryB0p4P0MwfE=";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -1374,10 +1374,10 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = Waqtu;
-				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Waqtu creates daily prayer blocks in your calendar so Outlook and Teams show you as busy during prayer times. Full access is required to add and remove these events.";
-				INFOPLIST_KEY_NSCalendarsUsageDescription = "Waqtu creates daily prayer blocks in your calendar so Outlook and Teams show you as busy during prayer times.";
-				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Waqtu needs your location to calculate accurate prayer times.";
+				INFOPLIST_KEY_CFBundleDisplayName = JoyoSukmo;
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "JoyoSukmo creates daily prayer blocks in your calendar so Outlook and Teams show you as busy during prayer times. Full access is required to add and remove these events.";
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "JoyoSukmo creates daily prayer blocks in your calendar so Outlook and Teams show you as busy during prayer times.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "JoyoSukmo needs your location to calculate accurate prayer times.";
 				INFOPLIST_KEY_SUFeedURL = "https://dl.getwaqtu.com/appcast.xml";
 				INFOPLIST_KEY_SUPublicEDKey = "l6zN4BLoja02J3sqJTs2CQRDWNmUId9ryB0p4P0MwfE=";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -1487,8 +1487,8 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = F6Q6UFUK69;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = Waqtu;
-				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Waqtu uses your location to calculate accurate prayer times.";
+				INFOPLIST_KEY_CFBundleDisplayName = JoyoSukmo;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "JoyoSukmo uses your location to calculate accurate prayer times.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -1524,13 +1524,13 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = Waqtu;
+				INFOPLIST_KEY_CFBundleDisplayName = JoyoSukmo;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
 				INFOPLIST_KEY_LSUIElement = YES;
-				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Waqtu creates daily prayer blocks in your calendar so Outlook and Teams show you as busy during prayer times. Full access is required to add and remove these events.";
-				INFOPLIST_KEY_NSCalendarsUsageDescription = "Waqtu creates daily prayer blocks in your calendar so Outlook and Teams show you as busy during prayer times.";
-				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Waqtu needs your location to calculate accurate prayer times.";
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "JoyoSukmo creates daily prayer blocks in your calendar so Outlook and Teams show you as busy during prayer times. Full access is required to add and remove these events.";
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "JoyoSukmo creates daily prayer blocks in your calendar so Outlook and Teams show you as busy during prayer times.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "JoyoSukmo needs your location to calculate accurate prayer times.";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
