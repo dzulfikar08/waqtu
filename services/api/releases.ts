@@ -97,7 +97,7 @@ export async function handleReleases(request: Request, env: ReleaseEnv): Promise
       .bind(
         version,
         short_version_string,
-        `Waqtu ${short_version_string}`,
+        `JoyoSukmo ${short_version_string}`,
         typeof description === "string" && description
           ? description
           : "Bug fixes and improvements.",

@@ -202,7 +202,7 @@ def ensure_beta_review_info(asc: Asc) -> None:
     )
     locs = asc.all(f"/v1/apps/{APP_ID}/betaAppLocalizations")
     loc_attrs = {
-        "description": "Waqtu shows prayer times, qibla, halaqah videos and Circles. Thank you for testing.",
+        "description": "JoyoSukmo shows prayer times, qibla, halaqah videos and Circles. Thank you for testing.",
         "feedbackEmail": a.REVIEW_CONTACT["contactEmail"],
     }
     # The submission needs a localization in the app's primary locale (App Store Connect rejects it otherwise).

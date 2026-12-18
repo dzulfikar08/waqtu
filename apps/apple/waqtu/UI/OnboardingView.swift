@@ -16,7 +16,7 @@ final class OnboardingWindow: NSWindow {
         )
         self.isReleasedWhenClosed = false
         self.titlebarAppearsTransparent = true
-        self.title = String(localized: "Welcome to Waqtu")
+        self.title = String(localized: "Welcome to JoyoSukmo")
         self.center()
         self.level = .floating
 
@@ -47,7 +47,7 @@ struct OnboardingView: View {
         OnboardingStep(
             icon: "clock.badge",
             title: String(localized: "Never Miss a Prayer"),
-            description: String(localized: "Waqtu shows prayer times right in your Mac's menu bar, with countdown to the next prayer.")
+            description: String(localized: "JoyoSukmo shows prayer times right in your Mac's menu bar, with countdown to the next prayer.")
         ),
         OnboardingStep(
             icon: "calendar.badge.plus",
@@ -56,7 +56,7 @@ struct OnboardingView: View {
         ),
         OnboardingStep(
             icon: "location.fill",
-            title: String(localized: "Let Waqtu Know Where You Are"),
+            title: String(localized: "Let JoyoSukmo Know Where You Are"),
             description: String(localized: "We use your Mac's location to calculate accurate prayer times. Your location never leaves your device — no tracking, no servers.")
         ),
         OnboardingStep(
@@ -74,7 +74,7 @@ struct OnboardingView: View {
                     .resizable()
                     .aspectRatio(contentMode: .fit)
                     .frame(width: 56, height: 56)
-                Text(verbatim: "Waqtu")
+                Text(verbatim: "JoyoSukmo")
                     .font(.system(size: 22, weight: .bold))
                     .foregroundColor(.waqtuText)
             }

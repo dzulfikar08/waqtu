@@ -2,9 +2,9 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import BackLink from "../components/BackLink.astro";
 
-const title = "Waqtu vs Alternatives — Compare Mac Prayer Apps";
+const title = "JoyoSukmo vs Alternatives — Compare Mac Prayer Apps";
 const description =
-  "Compare Waqtu with Sajda, Minarah, PrayerCal, and other Mac prayer time apps. See which app offers menu bar countdown, calendar blocking, and privacy.";
+  "Compare JoyoSukmo with Sajda, Minarah, PrayerCal, and other Mac prayer time apps. See which app offers menu bar countdown, calendar blocking, and privacy.";
 
 const features = [
   "Menu bar countdown",
@@ -29,7 +29,7 @@ interface Competitor {
 }
 
 const competitors: Competitor[] = [
-  { name: "Waqtu", price: "Free trial · Premium Rp 29.000/mo or Rp 249.000/yr", platform: "macOS 12+, iOS, Android", highlights: [true, true, true, true, true, true, true, true, true, true, true, true] },
+  { name: "JoyoSukmo", price: "Free trial · Premium Rp 29.000/mo or Rp 249.000/yr", platform: "macOS 12+, iOS, Android", highlights: [true, true, true, true, true, true, true, true, true, true, true, true] },
   { name: "Sajda", price: "Free / $3.99 Pro", platform: "macOS 13+", highlights: [true, false, false, true, true, true, true, false, false, false, false, false] },
   { name: "Minarah", price: "Free", platform: "macOS 14+", highlights: [false, false, false, true, false, false, true, false, true, false, false, false] },
   { name: "PrayerCal", price: "Free", platform: "Web (ICS)", highlights: [false, true, false, false, true, false, false, false, false, false, false, false] },
@@ -46,7 +46,7 @@ interface CompetitorDetail {
 
 const details: CompetitorDetail[] = [
   {
-    name: "Waqtu",
+    name: "JoyoSukmo",
     summary:
       "The only Mac app that combines menu bar countdown, calendar protection, and privacy-first design. Built for Muslim professionals who use a Mac at work.",
     pros: [
@@ -100,11 +100,11 @@ const details: CompetitorDetail[] = [
 <BaseLayout title={title} description={description} canonical="/compare" ogTitle={title} ogDescription={description}>
   <div class="relative z-10 min-h-screen px-6 py-16 sm:px-10 md:px-14 md:py-24">
     <div class="mx-auto max-w-6xl">
-      <BackLink href="/" label="Back to Waqtu" />
+      <BackLink href="/" label="Back to JoyoSukmo" />
 
-      <h1 class="font-display mb-4 text-3xl font-semibold tracking-tight text-[var(--waqtu-text)] sm:text-4xl">Waqtu vs Alternatives</h1>
+      <h1 class="font-display mb-4 text-3xl font-semibold tracking-tight text-[var(--waqtu-text)] sm:text-4xl">JoyoSukmo vs Alternatives</h1>
       <p class="mb-12 max-w-2xl text-[var(--waqtu-muted)] leading-relaxed">
-        Compare Waqtu with the most popular Mac prayer time apps. See which one gives you menu bar countdown, calendar protection, and complete privacy — all for a single payment.
+        Compare JoyoSukmo with the most popular Mac prayer time apps. See which one gives you menu bar countdown, calendar protection, and complete privacy — all for a single payment.
       </p>
 
       <div class="overflow-x-auto -mx-4 px-4">
@@ -113,7 +113,7 @@ const details: CompetitorDetail[] = [
             <tr class="border-b border-[var(--waqtu-border-strong)]">
               <th class="py-4 pr-4 text-left font-medium text-[var(--waqtu-text)] sticky left-0 bg-[var(--waqtu-bg)]">Feature</th>
               {competitors.map((c) => (
-                <th class={`py-4 px-3 text-center font-medium ${c.name === "Waqtu" ? "text-[var(--waqtu-gold)]" : "text-[var(--waqtu-muted)]"}`}>{c.name}</th>
+                <th class={`py-4 px-3 text-center font-medium ${c.name === "JoyoSukmo" ? "text-[var(--waqtu-gold)]" : "text-[var(--waqtu-muted)]"}`}>{c.name}</th>
               ))}
             </tr>
           </thead>
@@ -121,13 +121,13 @@ const details: CompetitorDetail[] = [
             <tr class="border-b border-[var(--waqtu-border)] bg-[var(--waqtu-bg-tint-1)]">
               <td class="py-3 pr-4 font-medium text-[var(--waqtu-text)] sticky left-0 bg-[var(--waqtu-bg)]">Price</td>
               {competitors.map((c) => (
-                <td class={`py-3 px-3 text-center text-xs ${c.name === "Waqtu" ? "text-[var(--waqtu-gold)] font-medium" : "text-[var(--waqtu-muted)]"}`}>{c.price}</td>
+                <td class={`py-3 px-3 text-center text-xs ${c.name === "JoyoSukmo" ? "text-[var(--waqtu-gold)] font-medium" : "text-[var(--waqtu-muted)]"}`}>{c.price}</td>
               ))}
             </tr>
             <tr class="border-b border-[var(--waqtu-border)] bg-[var(--waqtu-bg-tint-1)]">
               <td class="py-3 pr-4 font-medium text-[var(--waqtu-text)] sticky left-0 bg-[var(--waqtu-bg)]">Platform</td>
               {competitors.map((c) => (
-                <td class={`py-3 px-3 text-center text-xs ${c.name === "Waqtu" ? "text-[var(--waqtu-gold)] font-medium" : "text-[var(--waqtu-muted)]"}`}>{c.platform}</td>
+                <td class={`py-3 px-3 text-center text-xs ${c.name === "JoyoSukmo" ? "text-[var(--waqtu-gold)] font-medium" : "text-[var(--waqtu-muted)]"}`}>{c.platform}</td>
               ))}
             </tr>
             {features.map((feature, i) => (
@@ -190,11 +190,11 @@ const details: CompetitorDetail[] = [
 
       <div class="mt-20 text-center">
         <div class="neu-card inline-block p-8 sm:p-12">
-          <h2 class="font-display mb-4 text-2xl font-semibold text-[var(--waqtu-text)]">Ready to try Waqtu?</h2>
+          <h2 class="font-display mb-4 text-2xl font-semibold text-[var(--waqtu-text)]">Ready to try JoyoSukmo?</h2>
           <p class="mb-6 text-[var(--waqtu-muted)]">Free to try. No account needed. macOS 12+.</p>
           <div class="flex flex-wrap items-center justify-center gap-4">
             <a href="/mac#download" class="neu-btn inline-flex items-center gap-2 px-8 py-3.5 font-medium text-[var(--waqtu-bg)]">
-              Download Waqtu
+              Download JoyoSukmo
               <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 14l-7 7m0 0l-7-7m7 7V3" /></svg>
             </a>
             <a href="/mac#pricing" class="neu-btn-secondary inline-flex items-center gap-2 px-8 py-3.5 font-medium text-[var(--waqtu-text)]">See Premium pricing</a>

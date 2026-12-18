@@ -369,12 +369,12 @@
         }
       }
     },
-    "1. Quit Waqtu" : {
+    "1. Quit JoyoSukmo" : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1. Keluar dari Waqtu"
+            "value" : "1. Keluar dari JoyoSukmo"
           }
         }
       }
@@ -399,12 +399,12 @@
         }
       }
     },
-    "2. Drag Waqtu from Applications to Trash" : {
+    "2. Drag JoyoSukmo from Applications to Trash" : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. Seret Waqtu dari Aplikasi ke Tempat Sampah"
+            "value" : "2. Seret JoyoSukmo dari Aplikasi ke Tempat Sampah"
           }
         }
       }
@@ -429,12 +429,12 @@
         }
       }
     },
-    "4. System Settings → Privacy & Security → Calendars → remove Waqtu" : {
+    "4. System Settings → Privacy & Security → Calendars → remove JoyoSukmo" : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "4. Pengaturan Sistem → Privasi & Keamanan → Kalender → hapus Waqtu"
+            "value" : "4. Pengaturan Sistem → Privasi & Keamanan → Kalender → hapus JoyoSukmo"
           }
         }
       }
@@ -570,12 +570,12 @@
         }
       }
     },
-    "All settings will be reset to defaults, Waqtu events will be removed from your calendar, and the app will quit. Your subscription is not affected. Reopen Waqtu to start fresh." : {
+    "All settings will be reset to defaults, JoyoSukmo events will be removed from your calendar, and the app will quit. Your subscription is not affected. Reopen JoyoSukmo to start fresh." : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Semua pengaturan kembali ke bawaan, acara Waqtu dihapus dari kalendermu, lalu aplikasi keluar. Langgananmu tidak terpengaruh. Buka lagi Waqtu untuk memulai dari awal."
+            "value" : "Semua pengaturan kembali ke bawaan, acara JoyoSukmo dihapus dari kalendermu, lalu aplikasi keluar. Langgananmu tidak terpengaruh. Buka lagi JoyoSukmo untuk memulai dari awal."
           }
         }
       }
@@ -1188,12 +1188,12 @@
         }
       }
     },
-    "Delete the muhasabah copy on Waqtu's servers?" : {
+    "Delete the muhasabah copy on JoyoSukmo's servers?" : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hapus salinan muhasabah di server Waqtu?"
+            "value" : "Hapus salinan muhasabah di server JoyoSukmo?"
           }
         }
       }
@@ -1518,12 +1518,12 @@
         }
       }
     },
-    "Get Waqtu Premium" : {
+    "Get JoyoSukmo Premium" : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dapatkan Waqtu Premium"
+            "value" : "Dapatkan JoyoSukmo Premium"
           }
         }
       }
@@ -1704,12 +1704,12 @@
         }
       }
     },
-    "If System Settings already shows Full Access, toggle Waqtu off then on to refresh. Restart Mac if it still fails." : {
+    "If System Settings already shows Full Access, toggle JoyoSukmo off then on to refresh. Restart Mac if it still fails." : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jika Pengaturan Sistem sudah menunjukkan Akses Penuh, matikan lalu nyalakan lagi Waqtu di sana. Mulai ulang Mac jika masih gagal."
+            "value" : "Jika Pengaturan Sistem sudah menunjukkan Akses Penuh, matikan lalu nyalakan lagi JoyoSukmo di sana. Mulai ulang Mac jika masih gagal."
           }
         }
       }
@@ -1893,12 +1893,12 @@
         }
       }
     },
-    "Let Waqtu Know Where You Are" : {
+    "Let JoyoSukmo Know Where You Are" : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Beri Tahu Waqtu Lokasimu"
+            "value" : "Beri Tahu JoyoSukmo Lokasimu"
           }
         }
       }
@@ -2096,12 +2096,12 @@
         }
       }
     },
-    "More about Waqtu Premium" : {
+    "More about JoyoSukmo Premium" : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Selengkapnya tentang Waqtu Premium"
+            "value" : "Selengkapnya tentang JoyoSukmo Premium"
           }
         }
       }
@@ -2185,12 +2185,12 @@
         }
       }
     },
-    "No Waqtu Premium on this account yet. A subscription bought in Waqtu on your iPhone unlocks this Mac too." : {
+    "No JoyoSukmo Premium on this account yet. A subscription bought in JoyoSukmo on your iPhone unlocks this Mac too." : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Akun ini belum memiliki Waqtu Premium. Langganan yang dibeli di Waqtu untuk iPhone juga membuka Mac ini."
+            "value" : "Akun ini belum memiliki JoyoSukmo Premium. Langganan yang dibeli di JoyoSukmo untuk iPhone juga membuka Mac ini."
           }
         }
       }
@@ -2258,12 +2258,12 @@
     "OK" : {
       "shouldTranslate" : false
     },
-    "Off by default: your muhasabah notes stay on this Mac. When you turn this on they are stored on Waqtu's servers, tied to your account, so they sync with your iPhone. Only you can read them." : {
+    "Off by default: your muhasabah notes stay on this Mac. When you turn this on they are stored on JoyoSukmo's servers, tied to your account, so they sync with your iPhone. Only you can read them." : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mati secara bawaan: catatan muhasabahmu tetap di Mac ini. Kalau kamu menyalakannya, catatan disimpan di server Waqtu, terikat ke akunmu, sehingga ikut sinkron ke iPhone. Hanya kamu yang bisa membacanya."
+            "value" : "Mati secara bawaan: catatan muhasabahmu tetap di Mac ini. Kalau kamu menyalakannya, catatan disimpan di server JoyoSukmo, terikat ke akunmu, sehingga ikut sinkron ke iPhone. Hanya kamu yang bisa membacanya."
           }
         }
       }
@@ -2471,22 +2471,22 @@
         }
       }
     },
-    "Premium via your Waqtu account" : {
+    "Premium via your JoyoSukmo account" : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium lewat akun Waqtu-mu"
+            "value" : "Premium lewat akun JoyoSukmo-mu"
           }
         }
       }
     },
-    "Premium via your Waqtu account. Manage the subscription where you bought it." : {
+    "Premium via your JoyoSukmo account. Manage the subscription where you bought it." : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium lewat akun Waqtu-mu. Kelola langganan di tempat kamu membelinya."
+            "value" : "Premium lewat akun JoyoSukmo-mu. Kelola langganan di tempat kamu membelinya."
           }
         }
       }
@@ -2584,12 +2584,12 @@
         }
       }
     },
-    "Re-request full access and reload calendars. Use if your Outlook or other calendars don't appear. If they still don't show, quit and reopen Waqtu." : {
+    "Re-request full access and reload calendars. Use if your Outlook or other calendars don't appear. If they still don't show, quit and reopen JoyoSukmo." : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Minta ulang akses penuh dan muat ulang daftar kalender. Pakai jika kalender Outlook atau lainnya tidak muncul. Jika masih tidak muncul, keluar lalu buka lagi Waqtu."
+            "value" : "Minta ulang akses penuh dan muat ulang daftar kalender. Pakai jika kalender Outlook atau lainnya tidak muncul. Jika masih tidak muncul, keluar lalu buka lagi JoyoSukmo."
           }
         }
       }
@@ -2654,22 +2654,22 @@
         }
       }
     },
-    "Remove All Waqtu Events?" : {
+    "Remove All JoyoSukmo Events?" : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hapus Semua Acara Waqtu?"
+            "value" : "Hapus Semua Acara JoyoSukmo?"
           }
         }
       }
     },
-    "Remove all Waqtu events from calendar" : {
+    "Remove all JoyoSukmo events from calendar" : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hapus semua acara Waqtu dari kalender"
+            "value" : "Hapus semua acara JoyoSukmo dari kalender"
           }
         }
       }
@@ -2704,22 +2704,22 @@
         }
       }
     },
-    "Reset Waqtu" : {
+    "Reset JoyoSukmo" : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Atur Ulang Waqtu"
+            "value" : "Atur Ulang JoyoSukmo"
           }
         }
       }
     },
-    "Reset Waqtu?" : {
+    "Reset JoyoSukmo?" : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Atur Ulang Waqtu?"
+            "value" : "Atur Ulang JoyoSukmo?"
           }
         }
       }
@@ -2907,32 +2907,32 @@
         }
       }
     },
-    "Sign in to sync your prayer checklist and prayer settings with Waqtu on your iPhone, and to use the Waqtu Premium you subscribed to there. Your location is never uploaded." : {
+    "Sign in to sync your prayer checklist and prayer settings with JoyoSukmo on your iPhone, and to use the JoyoSukmo Premium you subscribed to there. Your location is never uploaded." : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Masuk untuk menyinkronkan mutabaah dan pengaturan sholat dengan Waqtu di iPhone, dan untuk memakai Waqtu Premium yang kamu langgani di sana. Lokasimu tidak pernah diunggah."
+            "value" : "Masuk untuk menyinkronkan mutabaah dan pengaturan sholat dengan JoyoSukmo di iPhone, dan untuk memakai JoyoSukmo Premium yang kamu langgani di sana. Lokasimu tidak pernah diunggah."
           }
         }
       }
     },
-    "Sign in to sync your prayer checklist and prayer settings with Waqtu on your iPhone. Your location is never uploaded." : {
+    "Sign in to sync your prayer checklist and prayer settings with JoyoSukmo on your iPhone. Your location is never uploaded." : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Masuk untuk menyinkronkan mutabaah dan pengaturan sholat dengan Waqtu di iPhone. Lokasimu tidak pernah diunggah."
+            "value" : "Masuk untuk menyinkronkan mutabaah dan pengaturan sholat dengan JoyoSukmo di iPhone. Lokasimu tidak pernah diunggah."
           }
         }
       }
     },
-    "Sign in under Account before subscribing so Premium also unlocks Waqtu on your iPhone." : {
+    "Sign in under Account before subscribing so Premium also unlocks JoyoSukmo on your iPhone." : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Masuk di Akun sebelum berlangganan agar Premium juga membuka Waqtu di iPhone-mu."
+            "value" : "Masuk di Akun sebelum berlangganan agar Premium juga membuka JoyoSukmo di iPhone-mu."
           }
         }
       }
@@ -3020,12 +3020,12 @@
         }
       }
     },
-    "Start Waqtu automatically when you log in." : {
+    "Start JoyoSukmo automatically when you log in." : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jalankan Waqtu otomatis saat kamu login."
+            "value" : "Jalankan JoyoSukmo otomatis saat kamu login."
           }
         }
       }
@@ -3110,12 +3110,12 @@
         }
       }
     },
-    "Subscribe in Waqtu on your iPhone or Android phone (Rp 29.000/month or Rp 249.000/year), then sign in here under Account with the same Waqtu account." : {
+    "Subscribe in JoyoSukmo on your iPhone or Android phone (Rp 29.000/month or Rp 249.000/year), then sign in here under Account with the same JoyoSukmo account." : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Berlangganan di Waqtu pada iPhone atau ponsel Android (Rp 29.000/bulan atau Rp 249.000/tahun), lalu masuk di sini lewat Akun dengan akun Waqtu yang sama."
+            "value" : "Berlangganan di JoyoSukmo pada iPhone atau ponsel Android (Rp 29.000/bulan atau Rp 249.000/tahun), lalu masuk di sini lewat Akun dengan akun JoyoSukmo yang sama."
           }
         }
       }
@@ -3130,22 +3130,22 @@
         }
       }
     },
-    "Subscribe to Waqtu Premium or sign in with your Waqtu account to keep using Waqtu." : {
+    "Subscribe to JoyoSukmo Premium or sign in with your JoyoSukmo account to keep using JoyoSukmo." : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Berlangganan Waqtu Premium atau masuk dengan akun Waqtu-mu untuk terus memakai Waqtu."
+            "value" : "Berlangganan JoyoSukmo Premium atau masuk dengan akun JoyoSukmo-mu untuk terus memakai JoyoSukmo."
           }
         }
       }
     },
-    "Subscribe to Waqtu Premium to use Waqtu, or sign in with a Waqtu account that has it." : {
+    "Subscribe to JoyoSukmo Premium to use JoyoSukmo, or sign in with a JoyoSukmo account that has it." : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Berlangganan Waqtu Premium untuk memakai Waqtu, atau masuk dengan akun Waqtu yang sudah memilikinya."
+            "value" : "Berlangganan JoyoSukmo Premium untuk memakai JoyoSukmo, atau masuk dengan akun JoyoSukmo yang sudah memilikinya."
           }
         }
       }
@@ -3310,12 +3310,12 @@
         }
       }
     },
-    "This will delete all prayer block events created by Waqtu from your calendar. Your other events are not affected." : {
+    "This will delete all prayer block events created by JoyoSukmo from your calendar. Your other events are not affected." : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ini akan menghapus semua acara blok sholat buatan Waqtu dari kalendermu. Acara lainnya tidak terpengaruh."
+            "value" : "Ini akan menghapus semua acara blok sholat buatan JoyoSukmo dari kalendermu. Acara lainnya tidak terpengaruh."
           }
         }
       }
@@ -3516,95 +3516,95 @@
         }
       }
     },
-    "Waqtu %@ is ready to install" : {
+    "JoyoSukmo %@ is ready to install" : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Waqtu %@ siap dipasang"
+            "value" : "JoyoSukmo %@ siap dipasang"
           }
         }
       }
     },
-    "Waqtu Premium" : {
+    "JoyoSukmo Premium" : {
       "shouldTranslate" : false
     },
-    "Waqtu Premium is active on this account." : {
+    "JoyoSukmo Premium is active on this account." : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Waqtu Premium aktif di akun ini."
+            "value" : "JoyoSukmo Premium aktif di akun ini."
           }
         }
       }
     },
-    "Waqtu Premium is active." : {
+    "JoyoSukmo Premium is active." : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Waqtu Premium aktif."
+            "value" : "JoyoSukmo Premium aktif."
           }
         }
       }
     },
-    "Waqtu Premium is one subscription for your Mac and iPhone, kept by your Waqtu account. It includes sync across your devices and Circles." : {
+    "JoyoSukmo Premium is one subscription for your Mac and iPhone, kept by your JoyoSukmo account. It includes sync across your devices and Circles." : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Waqtu Premium adalah satu langganan untuk Mac dan iPhone, tersimpan di akun Waqtu-mu. Termasuk sinkron antarperangkat dan Lingkaran."
+            "value" : "JoyoSukmo Premium adalah satu langganan untuk Mac dan iPhone, tersimpan di akun JoyoSukmo-mu. Termasuk sinkron antarperangkat dan Lingkaran."
           }
         }
       }
     },
-    "Waqtu account" : {
+    "JoyoSukmo account" : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Akun Waqtu"
+            "value" : "Akun JoyoSukmo"
           }
         }
       }
     },
-    "Waqtu for Android" : {
+    "JoyoSukmo for Android" : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Waqtu untuk Android"
+            "value" : "JoyoSukmo untuk Android"
           }
         }
       }
     },
-    "Waqtu for iPhone" : {
+    "JoyoSukmo for iPhone" : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Waqtu untuk iPhone"
+            "value" : "JoyoSukmo untuk iPhone"
           }
         }
       }
     },
-    "Waqtu shows prayer times right in your Mac's menu bar, with countdown to the next prayer." : {
+    "JoyoSukmo shows prayer times right in your Mac's menu bar, with countdown to the next prayer." : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Waqtu menampilkan waktu sholat langsung di bilah menu Mac, lengkap dengan hitung mundur ke sholat berikutnya."
+            "value" : "JoyoSukmo menampilkan waktu sholat langsung di bilah menu Mac, lengkap dengan hitung mundur ke sholat berikutnya."
           }
         }
       }
     },
-    "Waqtu will create daily prayer blocks in your calendar so you appear busy during prayer times. Events are recreated every day to match changing prayer times." : {
+    "JoyoSukmo will create daily prayer blocks in your calendar so you appear busy during prayer times. Events are recreated every day to match changing prayer times." : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Waqtu akan membuat blok sholat harian di kalendermu agar kamu tampak sibuk selama waktu sholat. Acara dibuat ulang setiap hari mengikuti perubahan waktu sholat."
+            "value" : "JoyoSukmo akan membuat blok sholat harian di kalendermu agar kamu tampak sibuk selama waktu sholat. Acara dibuat ulang setiap hari mengikuti perubahan waktu sholat."
           }
         }
       }
@@ -3619,12 +3619,12 @@
         }
       }
     },
-    "Welcome to Waqtu" : {
+    "Welcome to JoyoSukmo" : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Selamat Datang di Waqtu"
+            "value" : "Selamat Datang di JoyoSukmo"
           }
         }
       }
@@ -3689,12 +3689,12 @@
         }
       }
     },
-    "Your trial ends tomorrow. Subscribe to Waqtu Premium, or sign in with a subscribed Waqtu account, to keep using Waqtu." : {
+    "Your trial ends tomorrow. Subscribe to JoyoSukmo Premium, or sign in with a subscribed JoyoSukmo account, to keep using JoyoSukmo." : {
       "localizations" : {
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uji cobamu berakhir besok. Berlangganan Waqtu Premium, atau masuk dengan akun Waqtu yang berlangganan, untuk terus memakai Waqtu."
+            "value" : "Uji cobamu berakhir besok. Berlangganan JoyoSukmo Premium, atau masuk dengan akun JoyoSukmo yang berlangganan, untuk terus memakai JoyoSukmo."
           }
         }
       }

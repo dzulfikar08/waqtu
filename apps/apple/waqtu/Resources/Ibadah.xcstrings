@@ -1010,13 +1010,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Private: your muhasabah notes sync to your Waqtu account, and only you can read them. Turn this off in Settings → Account."
+            "value" : "Private: your muhasabah notes sync to your JoyoSukmo account, and only you can read them. Turn this off in Settings → Account."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pribadi: catatan muhasabah ikut sinkron ke akun Waqtu-mu, dan hanya kamu yang bisa membacanya. Matikan di Pengaturan → Akun."
+            "value" : "Pribadi: catatan muhasabah ikut sinkron ke akun JoyoSukmo-mu, dan hanya kamu yang bisa membacanya. Matikan di Pengaturan → Akun."
           }
         }
       }

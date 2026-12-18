@@ -1,10 +1,10 @@
-Waqtu for Mac is a menu bar app (LSUIElement, no Dock icon). After launch, click the Waqtu icon in the menu bar at the top right of the screen to open it. Waqtu for Mac requires Waqtu Premium: without it, the menu says "Subscribe to Waqtu Premium to use Waqtu, or sign in with a Waqtu account that has it." with an Upgrade button.
+JoyoSukmo for Mac is a menu bar app (LSUIElement, no Dock icon). After launch, click the JoyoSukmo icon in the menu bar at the top right of the screen to open it. JoyoSukmo for Mac requires JoyoSukmo Premium: without it, the menu says "Subscribe to JoyoSukmo Premium to use JoyoSukmo, or sign in with a JoyoSukmo account that has it." with an Upgrade button.
 
-Demo account (already has Waqtu Premium, so everything unlocks, including Circles and sync): the email and password are in the Sign-In Information. Sign in with them like this:
-1. Click the Waqtu icon in the menu bar, then Upgrade. The "Get Waqtu Premium" window opens with the tabs Upgrade and Account. (Once signed in, the same window is Settings, opened from the Settings button at the bottom of the menu.)
+Demo account (already has JoyoSukmo Premium, so everything unlocks, including Circles and sync): the email and password are in the Sign-In Information. Sign in with them like this:
+1. Click the JoyoSukmo icon in the menu bar, then Upgrade. The "Get JoyoSukmo Premium" window opens with the tabs Upgrade and Account. (Once signed in, the same window is Settings, opened from the Settings button at the bottom of the menu.)
 2. Open the Account tab.
 3. Click the small link "App reviewer? Sign in with email" (Indonesian: "Peninjau aplikasi? Masuk dengan email") below the Sign in with Apple and Google buttons.
-4. Enter the demo email and password and click Sign in. The account shows Waqtu Premium active and the whole app unlocks.
+4. Enter the demo email and password and click Sign in. The account shows JoyoSukmo Premium active and the whole app unlocks.
 This email sign-in only accepts the review account; regular users sign in with Apple or Google.
 
 How to review:
@@ -13,7 +13,7 @@ How to review:
 3. Settings > General: the full-screen prayer reminder (the "Test Overlay" button there shows it), notifications before prayers, and Calendar protection, which adds "busy" prayer blocks to a calendar the user picks (EventKit, only after the user turns it on and grants access).
 4. Optional, off by default: Settings > Slack sets the user's Slack status during prayers after the user connects Slack.
 
-In-app purchase: Waqtu Premium auto-renewing subscriptions in the group "Waqtu Premium": dat.waqtu.mac.premium.monthly (Rp 29.000/month) and dat.waqtu.mac.premium.yearly (Rp 249.000/year). New subscribers get a 1-week free trial (StoreKit introductory offer); for an eligible Apple ID the paywall shows the free week and the price after it. Without Premium the app shows the paywall (menu bar > Upgrade, tab Upgrade) with the subscribe buttons, Restore Purchases, the trial and auto-renewal terms and links to the Terms of Use and Privacy Policy. To test a purchase, use a sandbox Apple ID before signing in with the demo account, or sign out of it first (Account tab > Sign out). Buying does not require a Waqtu account. If the user is signed in, the purchase is also linked to the Waqtu account so it unlocks Waqtu on iPhone (the "Waqtu" app, 6826628861).
+In-app purchase: JoyoSukmo Premium auto-renewing subscriptions in the group "JoyoSukmo Premium": dat.waqtu.mac.premium.monthly (Rp 29.000/month) and dat.waqtu.mac.premium.yearly (Rp 249.000/year). New subscribers get a 1-week free trial (StoreKit introductory offer); for an eligible Apple ID the paywall shows the free week and the price after it. Without Premium the app shows the paywall (menu bar > Upgrade, tab Upgrade) with the subscribe buttons, Restore Purchases, the trial and auto-renewal terms and links to the Terms of Use and Privacy Policy. To test a purchase, use a sandbox Apple ID before signing in with the demo account, or sign out of it first (Account tab > Sign out). Buying does not require a JoyoSukmo account. If the user is signed in, the purchase is also linked to the JoyoSukmo account so it unlocks JoyoSukmo on iPhone (the "JoyoSukmo" app, 6826628861).
 
 Account: Settings > Account. Sync across devices and Circles (small anonymous halaqah groups with posts and voice notes, with report and block) need a signed-in account with Premium. Account deletion: Settings > Account > Delete account (signed-in users), with a confirmation dialog; it deletes the account and its server data. Please do not delete the demo account.
 

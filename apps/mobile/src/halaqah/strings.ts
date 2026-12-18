@@ -69,7 +69,7 @@ export const halaqahId = {
     minute: "Menit",
     hint: "Satu pengingat lembut sehari selama Ramadhan. Terlewat? Tidak apa-apa: tidak ada hitungan bolong, buka hari mana pun kapan saja.",
     denied:
-      "Notifikasi dimatikan untuk Waqtu. Aktifkan di pengaturan sistem agar pengingat muncul.",
+      "Notifikasi dimatikan untuk JoyoSukmo. Aktifkan di pengaturan sistem agar pengingat muncul.",
     title: "Halaqah hari ini",
     today: "Hari ke-{{day}}: {{title}}. Buka kapan pun kamu sempat.",
     continue: "Lanjutkan dari hari ke-{{day}} kapan pun kamu sempat.",
@@ -146,7 +146,7 @@ export const halaqahEn: Widen<typeof halaqahId> = {
     hour: "Hour",
     minute: "Minute",
     hint: "One gentle reminder a day during Ramadan. Missed one? That's fine: nothing is counted against you, open any day any time.",
-    denied: "Notifications are off for Waqtu. Turn them on in system settings to get the reminder.",
+    denied: "Notifications are off for JoyoSukmo. Turn them on in system settings to get the reminder.",
     title: "Today's halaqah",
     today: "Day {{day}}: {{title}}. Open it whenever you have a moment.",
     continue: "Continue from day {{day}} whenever you have a moment.",

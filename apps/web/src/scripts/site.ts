@@ -1,5 +1,5 @@
 /**
- * Waqtu site interactivity — vanilla TS, zero framework.
+ * JoyoSukmo site interactivity — vanilla TS, zero framework.
  * Wires up: header scroll state, mobile menu, FAQ accordion, media lightbox,
  * download links, and One Dollar Stats scroll-depth events.
  * Analytics clicks fire automatically via the `data-s-event` attributes.
@@ -82,7 +82,7 @@ function initLightbox() {
       if (media === "video2") {
         slot.innerHTML = `<video autoplay loop muted playsInline class="w-full rounded-lg shadow-2xl"><source src="/waqtu-3.mp4" type="video/mp4" /></video>`;
       } else if (media === "menuBar") {
-        slot.innerHTML = `<img src="/waqtu-4.webp" alt="Waqtu menu bar showing prayer time countdown" class="w-full rounded-lg shadow-2xl" />`;
+        slot.innerHTML = `<img src="/waqtu-4.webp" alt="JoyoSukmo menu bar showing prayer time countdown" class="w-full rounded-lg shadow-2xl" />`;
       } else {
         slot.innerHTML = `<img src="/waqtu.webp" alt="Teams calendar showing prayer time blocked as busy" class="w-full rounded-lg shadow-2xl" />`;
       }

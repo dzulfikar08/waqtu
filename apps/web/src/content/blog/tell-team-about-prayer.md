@@ -30,7 +30,7 @@ You don't need to explain the theology of salah. Most colleagues just need to kn
 
 The easiest approach: automatic calendar blocking. When your calendar shows busy blocks during prayer times, most people won't schedule over them. They won't ask why you're busy — they'll just pick the next available slot.
 
-Waqtu creates these blocks automatically. Your calendar shows you as busy. Teams shows you as "In a meeting." No awkward conversations needed.
+JoyoSukmo creates these blocks automatically. Your calendar shows you as busy. Teams shows you as "In a meeting." No awkward conversations needed.
 
 ## What not to do
 
@@ -50,10 +50,10 @@ If you're a manager and someone on your team mentions prayer needs:
 <div className="neu-card p-6 mt-10">
   <p className="font-medium text-[var(--waqtu-text)]">Make it effortless with calendar blocking</p>
   <p className="mt-2 text-sm text-[var(--waqtu-muted)]">
-    Waqtu automatically blocks your calendar during prayer times. Your colleagues see busy
+    JoyoSukmo automatically blocks your calendar during prayer times. Your colleagues see busy
     blocks. No explanations needed.
   </p>
   <a href="/mac#download" className="neu-btn mt-4 inline-flex items-center gap-2 px-6 py-3 font-medium text-[var(--waqtu-bg)]">
-    Download Waqtu
+    Download JoyoSukmo
   </a>
 </div>

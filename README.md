@@ -1,4 +1,4 @@
-# Waqtu
+# JoyoSukmo (formerly Waqtu)
 
 Prayer times, mutabaah yaumiyah, and halaqah for Muslims with little time. Privacy-first and open
 source. Website: [getwaqtu.com](https://getwaqtu.com).

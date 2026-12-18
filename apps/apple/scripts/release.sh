@@ -261,7 +261,7 @@ ln -sf /Applications "$DMG_DIR/Applications"
 
 rm -f "$DMG_PATH"
 hdiutil create \
-  -volname "Waqtu $VERSION" \
+  -volname "JoyoSukmo $VERSION" \
   -srcfolder "$DMG_DIR" \
   -ov -format UDZO \
   "$DMG_PATH"

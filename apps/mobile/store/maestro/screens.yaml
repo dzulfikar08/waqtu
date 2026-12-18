@@ -26,7 +26,7 @@ appId: ${APP_ID}
 - waitForAnimationToEnd
 
 - openLink: waqtu://demo?lang=${LOCALE}&to=today
-# iOS asks "Open in Waqtu?" a moment after the link; wait for either that dialog or the screen itself.
+# iOS asks "Open in JoyoSukmo?" a moment after the link; wait for either that dialog or the screen itself.
 - extendedWaitUntil:
     visible: ".*(Next prayer|Sholat berikutnya|Open in.*).*"
     timeout: 60000
@@ -45,7 +45,7 @@ appId: ${APP_ID}
 - takeScreenshot: ${LOCALE}-02-checklist
 
 - openLink: waqtu://demo?lang=${LOCALE}&to=week
-# iOS asks "Open in Waqtu?" a moment after the link; wait for either that dialog or the screen itself.
+# iOS asks "Open in JoyoSukmo?" a moment after the link; wait for either that dialog or the screen itself.
 - extendedWaitUntil:
     visible: ".*(Ulasan pekan ini|This week|Open in.*).*"
     timeout: 30000
@@ -60,7 +60,7 @@ appId: ${APP_ID}
 - takeScreenshot: ${LOCALE}-03-week
 
 - openLink: waqtu://demo?lang=${LOCALE}&to=ramadhan
-# iOS asks "Open in Waqtu?" a moment after the link; wait for either that dialog or the screen itself.
+# iOS asks "Open in JoyoSukmo?" a moment after the link; wait for either that dialog or the screen itself.
 - extendedWaitUntil:
     visible: ".*(Maghrib at|Maghrib pukul|Open in.*).*"
     timeout: 30000
@@ -79,7 +79,7 @@ appId: ${APP_ID}
 - takeScreenshot: ${LOCALE}-05-ramadhan-khatam
 
 - openLink: waqtu://demo?lang=${LOCALE}&to=settings
-# iOS asks "Open in Waqtu?" a moment after the link; wait for either that dialog or the screen itself.
+# iOS asks "Open in JoyoSukmo?" a moment after the link; wait for either that dialog or the screen itself.
 - extendedWaitUntil:
     visible: ".*(Bahasa|Language|Open in.*).*"
     timeout: 30000

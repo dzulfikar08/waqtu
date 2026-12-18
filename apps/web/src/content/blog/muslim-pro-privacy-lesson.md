@@ -20,7 +20,7 @@ Prayer apps need your location to calculate accurate prayer times. This makes th
 
 Reddit communities like r/islam and r/MuslimLounge were flooded with posts warning users to delete Muslim Pro. The hashtag #DeleteMuslimPro trended. Many users switched to open-source alternatives — but found them lacking features.
 
-## How Waqtu approaches privacy differently
+## How JoyoSukmo approaches privacy differently
 
 - **100% offline calculation** — Prayer times are calculated locally on your Mac using the Adhan library. Your coordinates never leave your device.
 - **No analytics, no tracking** — We don't collect usage data. No third-party SDKs. No data brokers.
@@ -39,9 +39,9 @@ Reddit communities like r/islam and r/MuslimLounge were flooded with posts warni
 <div class="neu-card p-6 mt-10">
   <p class="font-medium text-[var(--waqtu-text)]">Prayer times with no data collection</p>
   <p class="mt-2 text-sm text-[var(--waqtu-muted)]">
-    Waqtu calculates everything on your Mac. Your location, prayer times, and calendar stay on your device — always.
+    JoyoSukmo calculates everything on your Mac. Your location, prayer times, and calendar stay on your device — always.
   </p>
   <a href="/mac#download" class="neu-btn mt-4 inline-flex items-center gap-2 px-6 py-3 font-medium text-[var(--waqtu-bg)]">
-    Download Waqtu
+    Download JoyoSukmo
   </a>
 </div>

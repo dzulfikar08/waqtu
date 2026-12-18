@@ -45,7 +45,7 @@ export function reviewAccountStatements(input: ReviewAccountInput): string[] {
   const iso = quote(new Date(input.now).toISOString());
   const userId = `(SELECT id FROM "user" WHERE email = ${quote(email)})`;
   return [
-    `INSERT INTO "user" (id, name, email, emailVerified, createdAt, updatedAt) VALUES (${quote(input.newUserId)}, 'Waqtu Review', ${quote(email)}, 1, ${iso}, ${iso}) ON CONFLICT (email) DO UPDATE SET name = excluded.name, emailVerified = 1, updatedAt = excluded.updatedAt;`,
+    `INSERT INTO "user" (id, name, email, emailVerified, createdAt, updatedAt) VALUES (${quote(input.newUserId)}, 'JoyoSukmo Review', ${quote(email)}, 1, ${iso}, ${iso}) ON CONFLICT (email) DO UPDATE SET name = excluded.name, emailVerified = 1, updatedAt = excluded.updatedAt;`,
     `DELETE FROM account WHERE providerId = 'credential' AND userId = ${userId};`,
     `INSERT INTO account (id, accountId, providerId, userId, password, createdAt, updatedAt) SELECT ${quote(input.newAccountId)}, id, 'credential', id, ${quote(input.passwordHash)}, ${iso}, ${iso} FROM "user" WHERE email = ${quote(email)};`,
     `INSERT INTO entitlement (source, external_id, user_id, product_id, environment, expires_at, order_id, revoked_at, signed_at, created_at, updated_at) SELECT 'review', id, id, NULL, NULL, ${REVIEW_PREMIUM_EXPIRES_AT}, NULL, NULL, ${input.now}, ${input.now}, ${input.now} FROM "user" WHERE email = ${quote(email)} ON CONFLICT (source, external_id) DO UPDATE SET expires_at = excluded.expires_at, revoked_at = NULL, signed_at = excluded.signed_at, updated_at = excluded.updated_at;`,

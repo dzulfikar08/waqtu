@@ -46,9 +46,9 @@ function generateAppcast(items: AppcastItem[]): string {
   return `<?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
-    <title>Waqtu App Updates</title>
+    <title>JoyoSukmo App Updates</title>
     <link>https://waqt-updates.dzulfikar-at.workers.dev/</link>
-    <description>Most recent Waqtu releases with automatic updates.</description>
+    <description>Most recent JoyoSukmo releases with automatic updates.</description>
     <language>en</language>
     ${itemsXml}
   </channel>
@@ -165,7 +165,7 @@ export default {
       } catch (e) {
         console.error("Appcast error:", e);
         return new Response(
-          '<?xml version="1.0"?><rss version="2.0"><channel><title>Waqtu Updates</title><item></item></channel></rss>',
+          '<?xml version="1.0"?><rss version="2.0"><channel><title>JoyoSukmo Updates</title><item></item></channel></rss>',
           {
             status: 200,
             headers: { "Content-Type": "application/xml; charset=utf-8" },

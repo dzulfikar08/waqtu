@@ -36,7 +36,7 @@ const schema = {
   "@graph": [
     {
       "@type": "SoftwareApplication",
-      name: "Waqtu",
+      name: "JoyoSukmo",
       operatingSystem: "iOS, Android, macOS",
       applicationCategory: "LifestyleApplication",
       description: t.schema.appDescription,
@@ -47,7 +47,7 @@ const schema = {
     {
       "@type": "Organization",
       "@id": `${siteUrl}/#organization`,
-      name: "Waqtu",
+      name: "JoyoSukmo",
       url: siteUrl,
       logo: `${siteUrl}/og-image.webp`,
       sameAs: [REPO_URL],
@@ -61,7 +61,7 @@ const schema = {
         acceptedAnswer: { "@type": "Answer", text: fill(item.answer) },
       })),
     },
-    { "@type": "WebSite", name: "Waqtu", url: siteUrl, inLanguage: t.htmlLang },
+    { "@type": "WebSite", name: "JoyoSukmo", url: siteUrl, inLanguage: t.htmlLang },
   ],
 };
 
@@ -100,7 +100,7 @@ const nav = [
 
   <header class="lp-header px-6 sm:px-10 md:px-14">
     <div class="mx-auto flex max-w-6xl items-center justify-between gap-4">
-      <a href={t.path} class="font-display text-xl font-semibold tracking-tight text-[var(--waqtu-text)]">Waqtu</a>
+      <a href={t.path} class="font-display text-xl font-semibold tracking-tight text-[var(--waqtu-text)]">JoyoSukmo</a>
 
       <nav class="hidden items-center gap-7 text-sm md:flex" aria-label="Primary">
         {
@@ -435,7 +435,7 @@ const nav = [
   <footer class="border-t border-[var(--waqtu-border)] px-6 py-10 sm:px-10 md:px-14">
     <div class="mx-auto flex max-w-6xl flex-col gap-6 md:flex-row md:items-center md:justify-between">
       <p class="max-w-sm text-sm leading-relaxed text-[var(--waqtu-muted)]">
-        <span class="font-display font-semibold text-[var(--waqtu-text)]">Waqtu.</span>
+        <span class="font-display font-semibold text-[var(--waqtu-text)]">JoyoSukmo.</span>
         {t.footer.note}
       </p>
       <nav class="flex flex-wrap items-center gap-x-6 gap-y-1 text-sm" aria-label="Footer">
@@ -448,7 +448,7 @@ const nav = [
         <a href={REPO_URL} rel="noopener" class="text-[var(--waqtu-muted)] hover:text-[var(--waqtu-text)]">{t.footer.github}</a>
         <a href={locale === "id" ? "/support" : "/en/support"} class="text-[var(--waqtu-muted)] hover:text-[var(--waqtu-text)]">{t.footer.support}</a>
       </nav>
-      <p class="text-sm text-[var(--waqtu-muted)]">&copy; 2026 Waqtu</p>
+      <p class="text-sm text-[var(--waqtu-muted)]">&copy; 2026 JoyoSukmo</p>
     </div>
   </footer>
 </BaseLayout>

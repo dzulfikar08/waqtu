@@ -22,7 +22,7 @@
       "localizations" : [
 
       ],
-      "name" : "Waqtu Premium",
+      "name" : "JoyoSukmo Premium",
       "subscriptions" : [
         {
           "adHocOffers" : [
@@ -44,18 +44,18 @@
           "localizations" : [
             {
               "description" : "Sync across devices and Circles on Mac, iPhone and Android.",
-              "displayName" : "Waqtu Premium (monthly)",
+              "displayName" : "JoyoSukmo Premium (monthly)",
               "locale" : "en_US"
             },
             {
               "description" : "Sinkron antarperangkat dan Lingkaran di Mac, iPhone, dan Android.",
-              "displayName" : "Waqtu Premium (bulanan)",
+              "displayName" : "JoyoSukmo Premium (bulanan)",
               "locale" : "id"
             }
           ],
           "productID" : "dat.waqtu.mac.premium.monthly",
           "recurringSubscriptionPeriod" : "P1M",
-          "referenceName" : "Waqtu Premium Mac Monthly",
+          "referenceName" : "JoyoSukmo Premium Mac Monthly",
           "subscriptionGroupID" : "5E1C0D7A",
           "type" : "RecurringSubscription",
           "winbackOffers" : [
@@ -82,18 +82,18 @@
           "localizations" : [
             {
               "description" : "Sync across devices and Circles on Mac, iPhone and Android.",
-              "displayName" : "Waqtu Premium (yearly)",
+              "displayName" : "JoyoSukmo Premium (yearly)",
               "locale" : "en_US"
             },
             {
               "description" : "Sinkron antarperangkat dan Lingkaran di Mac, iPhone, dan Android.",
-              "displayName" : "Waqtu Premium (tahunan)",
+              "displayName" : "JoyoSukmo Premium (tahunan)",
               "locale" : "id"
             }
           ],
           "productID" : "dat.waqtu.mac.premium.yearly",
           "recurringSubscriptionPeriod" : "P1Y",
-          "referenceName" : "Waqtu Premium Mac Yearly",
+          "referenceName" : "JoyoSukmo Premium Mac Yearly",
           "subscriptionGroupID" : "5E1C0D7A",
           "type" : "RecurringSubscription",
           "winbackOffers" : [

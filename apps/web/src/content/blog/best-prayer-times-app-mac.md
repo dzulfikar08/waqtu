@@ -1,6 +1,6 @@
 ---
 title: "Best Prayer Times App for Mac in 2026 (Compared & Ranked)"
-description: "The best prayer times apps for Mac in 2026, ranked by features, privacy, and price. Compare Waqtu, Sajda, Minarah, PrayerCal, and Guidance."
+description: "The best prayer times apps for Mac in 2026, ranked by features, privacy, and price. Compare JoyoSukmo, Sajda, Minarah, PrayerCal, and Guidance."
 pubDate: "July 2026"
 category: "Comparison"
 readTime: "7 min read"
@@ -29,7 +29,7 @@ Want the full feature-by-feature table? [See the complete comparison here](/comp
     <thead>
       <tr>
         <th>App</th>
-        <th class="waqtu-col">Waqtu</th>
+        <th class="waqtu-col">JoyoSukmo</th>
         <th>Sajda</th>
         <th>Minarah</th>
         <th>PrayerCal</th>
@@ -73,9 +73,9 @@ Want the full feature-by-feature table? [See the complete comparison here](/comp
   </table>
 </div>
 
-## 1. Waqtu — best overall for Muslim professionals
+## 1. JoyoSukmo — best overall for Muslim professionals
 
-[Waqtu](/) is the only native Mac app that puts a prayer countdown in your menu bar _and_ blocks your calendar during every salah. For anyone who schedules meetings in Outlook or Teams, that combination is the whole point.
+[JoyoSukmo](/) is the only native Mac app that puts a prayer countdown in your menu bar _and_ blocks your calendar during every salah. For anyone who schedules meetings in Outlook or Teams, that combination is the whole point.
 
 **Best for:** Muslim professionals who use a Mac at work and want their calendar protected automatically.
 
@@ -87,13 +87,13 @@ Want the full feature-by-feature table? [See the complete comparison here](/comp
 - Slack status sets itself to "Praying" and clears when the block ends
 - Fully offline; your location never leaves your Mac
 - Multiple calculation methods, plus per-prayer offsets to match your mosque
-- Free trial; one Waqtu Premium subscription (Rp 29.000/month or Rp 249.000/year) unlocks sync and Circles on Mac, iPhone and Android
+- Free trial; one JoyoSukmo Premium subscription (Rp 29.000/month or Rp 249.000/year) unlocks sync and Circles on Mac, iPhone and Android
 
 **Cons:**
 
 - Premium features need a subscription
 
-_Verdict:_ If you miss prayers because of meetings, Waqtu is built for exactly that problem. Read more in our guide on [why you need a prayer times app on your Mac](/blog/why-mac-prayer-times-app).
+_Verdict:_ If you miss prayers because of meetings, JoyoSukmo is built for exactly that problem. Read more in our guide on [why you need a prayer times app on your Mac](/blog/why-mac-prayer-times-app).
 
 ## 2. Sajda — best open-source option
 
@@ -137,20 +137,20 @@ Guidance is one of the longest-running Islamic apps on macOS. It's trusted and s
 
 ## Which Mac prayer times app should you pick?
 
-For most Muslim professionals, the decision comes down to one question: do you need your calendar protected during prayers? If yes, only Waqtu and PrayerCal do it — and only Waqtu does it from a native menu bar app, offline, with reminders. If you just want to see the next prayer, Sajda is a fine open-source pick.
+For most Muslim professionals, the decision comes down to one question: do you need your calendar protected during prayers? If yes, only JoyoSukmo and PrayerCal do it — and only JoyoSukmo does it from a native menu bar app, offline, with reminders. If you just want to see the next prayer, Sajda is a fine open-source pick.
 
 Still deciding? Our [setup guide](/blog/show-prayer-times-menu-bar-mac) walks through getting prayer times in your menu bar in a few minutes, and our deep [feature comparison](/compare) covers every detail.
 
 <div class="neu-card p-6 mt-10">
-  <p class="font-medium text-[var(--waqtu-text)]">Try Waqtu free</p>
+  <p class="font-medium text-[var(--waqtu-text)]">Try JoyoSukmo free</p>
   <p class="mt-2 text-sm text-[var(--waqtu-muted)]">
-    Download Waqtu and get a prayer countdown in your menu bar, with calendar
+    Download JoyoSukmo and get a prayer countdown in your menu bar, with calendar
     protection, in minutes. macOS 12+.
   </p>
   <a
     href="/mac#download"
     class="neu-btn mt-4 inline-flex items-center gap-2 px-6 py-3 font-medium text-[var(--waqtu-bg)]"
   >
-    Download Waqtu
+    Download JoyoSukmo
   </a>
 </div>

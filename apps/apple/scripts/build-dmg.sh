@@ -12,7 +12,7 @@ APP_NAME="waqtu"
 BUILD_DIR="$PROJECT_DIR/build"
 DMG_DIR="$BUILD_DIR/dmg"
 VERSION="${1:-}"
-DMG_VOLUME_NAME="Waqtu"
+DMG_VOLUME_NAME="JoyoSukmo"
 
 cd "$PROJECT_DIR"
 
@@ -124,7 +124,7 @@ ln -sf /Applications "$DMG_DIR/Applications"
 
 if [[ -n "$VERSION" ]]; then
   DMG_OUTPUT="$BUILD_DIR/Waqtu-${VERSION}.dmg"
-  DMG_VOLUME_NAME="Waqtu $VERSION"
+  DMG_VOLUME_NAME="JoyoSukmo $VERSION"
 else
   DMG_OUTPUT="$PROJECT_DIR/Waqtu.dmg"
 fi

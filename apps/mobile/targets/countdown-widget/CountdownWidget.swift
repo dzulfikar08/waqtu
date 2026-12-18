@@ -87,8 +87,8 @@ struct CountdownWidgetView: View {
       } else {
         Text(
           localized(
-            "Buka Waqtu untuk memuat waktu imsak dan maghrib.",
-            "Open Waqtu to load the imsak and maghrib times."
+            "Buka JoyoSukmo untuk memuat waktu imsak dan maghrib.",
+            "Open JoyoSukmo to load the imsak and maghrib times."
           )
         )
         .font(.caption)

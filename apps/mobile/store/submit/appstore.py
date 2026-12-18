@@ -114,23 +114,23 @@ AGE_RATING = {
 # Used only when a subscription or its group has no localization for a locale yet.
 SUBSCRIPTION_TEXT = {
     "dat.waqtu.premium.monthly": {
-        "id": ("Waqtu Premium Bulanan", "Sinkron antarperangkat dan Lingkaran halaqah"),
-        "en-US": ("Waqtu Premium Monthly", "Sync across devices and halaqah Circles"),
+        "id": ("JoyoSukmo Premium Bulanan", "Sinkron antarperangkat dan Lingkaran halaqah"),
+        "en-US": ("JoyoSukmo Premium Monthly", "Sync across devices and halaqah Circles"),
     },
     "dat.waqtu.premium.yearly": {
-        "id": ("Waqtu Premium Tahunan", "Sinkron antarperangkat dan Lingkaran halaqah"),
-        "en-US": ("Waqtu Premium Yearly", "Sync across devices and halaqah Circles"),
+        "id": ("JoyoSukmo Premium Tahunan", "Sinkron antarperangkat dan Lingkaran halaqah"),
+        "en-US": ("JoyoSukmo Premium Yearly", "Sync across devices and halaqah Circles"),
     },
     "dat.waqtu.mac.premium.monthly": {
-        "id": ("Waqtu Premium Bulanan", "Waqtu di Mac, sinkron dan Lingkaran"),
-        "en-US": ("Waqtu Premium Monthly", "Waqtu on Mac, sync and Circles"),
+        "id": ("JoyoSukmo Premium Bulanan", "JoyoSukmo di Mac, sinkron dan Lingkaran"),
+        "en-US": ("JoyoSukmo Premium Monthly", "JoyoSukmo on Mac, sync and Circles"),
     },
     "dat.waqtu.mac.premium.yearly": {
-        "id": ("Waqtu Premium Tahunan", "Waqtu di Mac, sinkron dan Lingkaran"),
-        "en-US": ("Waqtu Premium Yearly", "Waqtu on Mac, sync and Circles"),
+        "id": ("JoyoSukmo Premium Tahunan", "JoyoSukmo di Mac, sinkron dan Lingkaran"),
+        "en-US": ("JoyoSukmo Premium Yearly", "JoyoSukmo on Mac, sync and Circles"),
     },
 }
-GROUP_NAME = "Waqtu Premium"
+GROUP_NAME = "JoyoSukmo Premium"
 EDITABLE_VERSION_STATES = {
     "PREPARE_FOR_SUBMISSION",
     "READY_FOR_REVIEW",

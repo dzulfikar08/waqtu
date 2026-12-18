@@ -30,7 +30,7 @@ Phone apps are great — for home. At work:
 
 ## Why the menu bar
 
-The macOS menu bar is the most glanceable real estate on your computer. It's always visible, always one look away. Waqtu puts the next prayer countdown there — “Dhuhr in 1h 45m” — quietly updating every second.
+The macOS menu bar is the most glanceable real estate on your computer. It's always visible, always one look away. JoyoSukmo puts the next prayer countdown there — “Dhuhr in 1h 45m” — quietly updating every second.
 
 You don't open anything. You don't check anything. You just see it, like you see the time.
 
@@ -44,18 +44,18 @@ You don't open anything. You don't check anything. You just see it, like you see
 
 ## No account needed
 
-Waqtu doesn't require an account. There's no login, no cloud sync (unless you want it), no data collection. Everything runs locally on your Mac. Your prayer data is yours alone.
+JoyoSukmo doesn't require an account. There's no login, no cloud sync (unless you want it), no data collection. Everything runs locally on your Mac. Your prayer data is yours alone.
 
 ## Free to try, one subscription for every device
 
-Download Waqtu and try it free. Waqtu Premium is Rp 29.000/month or Rp 249.000/year, bought in the App Store, Google Play or the Mac App Store edition. One subscription on your Waqtu account unlocks every device you sign in on.
+Download JoyoSukmo and try it free. JoyoSukmo Premium is Rp 29.000/month or Rp 249.000/year, bought in the App Store, Google Play or the Mac App Store edition. One subscription on your JoyoSukmo account unlocks every device you sign in on.
 
 <div className="neu-card p-6 mt-10">
   <p className="font-medium text-[var(--waqtu-text)]">Try it yourself</p>
   <p className="mt-2 text-sm text-[var(--waqtu-muted)]">
-    Download Waqtu free. The trial gives you full access. See how prayer times in your menu bar changes your day.
+    Download JoyoSukmo free. The trial gives you full access. See how prayer times in your menu bar changes your day.
   </p>
   <a href="/mac#download" className="neu-btn mt-4 inline-flex items-center gap-2 px-6 py-3 font-medium text-[var(--waqtu-bg)]">
-    Download Waqtu
+    Download JoyoSukmo
   </a>
 </div>

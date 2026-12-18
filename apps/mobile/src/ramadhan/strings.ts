@@ -80,7 +80,7 @@ export const ramadhanId = {
     shareUnavailable: "Berbagi tidak tersedia di perangkat ini.",
     shareFailed: "Gagal membuat gambar. Coba lagi.",
     shareTitle: "Imsakiyah Ramadhan",
-    footer: "Dibuat dengan Waqtu · getwaqtu.com",
+    footer: "Dibuat dengan JoyoSukmo · getwaqtu.com",
   },
   qadha: {
     title: "Qadha puasa",
@@ -213,7 +213,7 @@ export const ramadhanEn: Widen<typeof ramadhanId> = {
     shareUnavailable: "Sharing is not available on this device.",
     shareFailed: "Could not create the image. Try again.",
     shareTitle: "Ramadan imsakiyah",
-    footer: "Made with Waqtu · getwaqtu.com",
+    footer: "Made with JoyoSukmo · getwaqtu.com",
   },
   qadha: {
     title: "Make-up fasts (qadha)",

@@ -2,9 +2,9 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import BackLink from "../../components/BackLink.astro";
 
-const title = "Slack Setup Guide — Waqtu Resources";
+const title = "Slack Setup Guide — JoyoSukmo Resources";
 const description =
-  "Step-by-step guide to connecting Waqtu with Slack for automatic prayer status updates. Set your status to 'Praying' during prayer times.";
+  "Step-by-step guide to connecting JoyoSukmo with Slack for automatic prayer status updates. Set your status to 'Praying' during prayer times.";
 ---
 
 <BaseLayout title={title} description={description} canonical="/resources/slack-setup" ogTitle={title} ogDescription={description}>
@@ -12,9 +12,9 @@ const description =
     <article class="mx-auto max-w-3xl">
       <BackLink href="/resources" label="Back to Resources" />
 
-      <h1 class="font-display mb-4 text-3xl font-semibold tracking-tight text-[var(--waqtu-text)] sm:text-4xl">How to Set Up Slack Status with Waqtu</h1>
+      <h1 class="font-display mb-4 text-3xl font-semibold tracking-tight text-[var(--waqtu-text)] sm:text-4xl">How to Set Up Slack Status with JoyoSukmo</h1>
       <p class="mb-10 text-[var(--waqtu-muted)] leading-relaxed">
-        Follow this guide to connect Waqtu to Slack. Your status will automatically change to &ldquo;Praying&rdquo; during prayer times.
+        Follow this guide to connect JoyoSukmo to Slack. Your status will automatically change to &ldquo;Praying&rdquo; during prayer times.
       </p>
 
       <div class="prose-waqtu">
@@ -26,7 +26,7 @@ const description =
 
         <section>
           <h2>2. Name Your App</h2>
-          <p>Name it something like &ldquo;Waqtu&rdquo; and select your workspace. This name appears in your team&apos;s app directory.</p>
+          <p>Name it something like &ldquo;JoyoSukmo&rdquo; and select your workspace. This name appears in your team&apos;s app directory.</p>
         </section>
 
         <section>
@@ -34,7 +34,7 @@ const description =
           <p>In the left sidebar, navigate to <strong>OAuth &amp; Permissions</strong>.</p>
           <p>Scroll to <strong>Scopes</strong> → <strong>User Token Scopes</strong> → click <strong>Add an OAuth Scope</strong>.</p>
           <p>Search for and add: <code>users.profile:write</code></p>
-          <p class="text-sm">This scope allows Waqtu to update YOUR Slack status. It cannot read messages or access channels.</p>
+          <p class="text-sm">This scope allows JoyoSukmo to update YOUR Slack status. It cannot read messages or access channels.</p>
         </section>
 
         <section>
@@ -53,9 +53,9 @@ const description =
         </section>
 
         <section>
-          <h2>6. Paste into Waqtu</h2>
+          <h2>6. Paste into JoyoSukmo</h2>
           <ol>
-            <li>Open Waqtu Settings (click the Waqtu icon → Settings)</li>
+            <li>Open JoyoSukmo Settings (click the JoyoSukmo icon → Settings)</li>
             <li>Go to the <strong>Slack</strong> tab</li>
             <li>Paste your token into the &ldquo;User OAuth Token&rdquo; field</li>
             <li>Click <strong>Connect</strong></li>
@@ -66,7 +66,7 @@ const description =
 
         <section>
           <h2>Done!</h2>
-          <p>When the next prayer time arrives, Waqtu will automatically set your Slack status. It auto-clears after the prayer block ends — no manual toggling needed.</p>
+          <p>When the next prayer time arrives, JoyoSukmo will automatically set your Slack status. It auto-clears after the prayer block ends — no manual toggling needed.</p>
         </section>
 
         <section>
@@ -75,14 +75,14 @@ const description =
             <li><strong>Status not updating?</strong> — Make sure the token starts with <code>xoxp-</code> (not <code>xoxb-</code> which is a bot token).</li>
             <li><strong>Token rejected?</strong> — Revisit OAuth &amp; Permissions and confirm <code>users.profile:write</code> is listed under User Token Scopes.</li>
             <li><strong>Want to disconnect?</strong> — Click Disconnect in the Slack tab, or revoke the app at api.slack.com/apps.</li>
-            <li><strong>Security concern?</strong> — Your token stays in your Mac&apos;s Keychain. Waqtu never transmits it to any server.</li>
+            <li><strong>Security concern?</strong> — Your token stays in your Mac&apos;s Keychain. JoyoSukmo never transmits it to any server.</li>
           </ul>
         </section>
       </div>
 
       <div class="mt-12 neu-card p-6 text-center">
-        <p class="font-medium text-[var(--waqtu-text)]">Haven&apos;t downloaded Waqtu yet?</p>
-        <a href="/mac#download" class="neu-btn mt-4 inline-flex items-center gap-2 px-6 py-3 font-medium text-[var(--waqtu-bg)]">Download Waqtu</a>
+        <p class="font-medium text-[var(--waqtu-text)]">Haven&apos;t downloaded JoyoSukmo yet?</p>
+        <a href="/mac#download" class="neu-btn mt-4 inline-flex items-center gap-2 px-6 py-3 font-medium text-[var(--waqtu-bg)]">Download JoyoSukmo</a>
       </div>
     </article>
   </div>

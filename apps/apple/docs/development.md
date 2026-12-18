@@ -1,4 +1,4 @@
-# Waqtu Development Documentation
+# JoyoSukmo Development Documentation
 
 > **Last updated**: May 2025
 > **App version**: 1.0+
@@ -7,7 +7,7 @@
 
 ## Architecture
 
-Waqtu is a native macOS menu bar app built with SwiftUI and AppKit.
+JoyoSukmo is a native macOS menu bar app built with SwiftUI and AppKit.
 
 ### Tech Stack
 
@@ -16,7 +16,7 @@ Waqtu is a native macOS menu bar app built with SwiftUI and AppKit.
 - **Calendar**: EventKit (Exchange, iCloud, Google Calendar via CalDAV)
 - **Location**: CoreLocation (on-device only, never transmitted)
 - **Updates**: Sparkle 2 (auto-update via Cloudflare Worker + R2)
-- **Payments**: Waqtu Premium subscription. Mac App Store build: StoreKit 2 (`MacStoreSubscription`); direct build: none, premium comes from the signed-in Waqtu account (`GET /v1/entitlement`)
+- **Payments**: JoyoSukmo Premium subscription. Mac App Store build: StoreKit 2 (`MacStoreSubscription`); direct build: none, premium comes from the signed-in JoyoSukmo account (`GET /v1/entitlement`)
 - **Slack**: Slack Web API (`users.profile.set`)
 
 ### Project Structure
@@ -139,7 +139,7 @@ Automatically sets Slack status during prayer times.
 2. Create an app with scope: `users.profile:write`
 3. Install to workspace
 4. Copy User OAuth Token (starts with `xoxp-`)
-5. Paste into Waqtu Settings → Connect
+5. Paste into JoyoSukmo Settings → Connect
 6. Enable "Auto-set Slack status"
 
 **Configuration**:
@@ -169,11 +169,11 @@ Auto-detect via CoreLocation or manual coordinates. Location never leaves the de
 ### 10. Trial & Premium
 
 - Direct-download build: 7-day local trial (`TrialManager`, Keychain), with a trial banner in the menu bar
-  (days remaining); then Waqtu Premium held by the signed-in Waqtu account (subscribed on the phone)
-- Mac App Store build: no local trial. Waqtu needs Waqtu Premium: an App Store subscription (monthly or
+  (days remaining); then JoyoSukmo Premium held by the signed-in JoyoSukmo account (subscribed on the phone)
+- Mac App Store build: no local trial. JoyoSukmo needs JoyoSukmo Premium: an App Store subscription (monthly or
   yearly, each with a one-week free trial as its introductory offer) or premium on the signed-in account;
   without it the menu bar and Settings show the subscribe screen
-- Waqtu Premium is one subscription for Mac, iPhone and Android
+- JoyoSukmo Premium is one subscription for Mac, iPhone and Android
 
 ### 11. First-Run Onboarding
 
@@ -181,7 +181,7 @@ Auto-detect via CoreLocation or manual coordinates. Location never leaves the de
 
 1. "Never Miss a Prayer" — menu bar presence
 2. "Calendar Protection" — Teams/Outlook busy blocks
-3. "Let Waqtu Know Where You Are" — privacy-first location
+3. "Let JoyoSukmo Know Where You Are" — privacy-first location
 4. "Gentle Reminders" — overlay + audio
 
 ### 12. Color System

@@ -124,12 +124,12 @@ const id: LandingCopy = {
   htmlLang: "id",
   path: "/",
   meta: {
-    title: "Waqtu: halaqah tanpa macet, waktu sholat, dan mutabaah harian",
+    title: "JoyoSukmo: halaqah tanpa macet, waktu sholat, dan mutabaah harian",
     description:
-      "Waqtu untuk iOS, Android, dan Mac: waktu sholat, mutabaah yaumiyah, dan halaqah asinkron untuk muslim yang sibuk atau lebih nyaman tanpa keramaian. Privasi dulu, kode terbuka. Daftar waitlist sebelum Ramadhan 1448H.",
+      "JoyoSukmo untuk iOS, Android, dan Mac: waktu sholat, mutabaah yaumiyah, dan halaqah asinkron untuk muslim yang sibuk atau lebih nyaman tanpa keramaian. Privasi dulu, kode terbuka. Daftar waitlist sebelum Ramadhan 1448H.",
     keywords:
-      "waktu sholat, jadwal sholat, mutabaah yaumiyah, halaqah online, aplikasi ibadah harian, mode ramadhan, aplikasi muslim tanpa iklan, waqtu",
-    ogImageAlt: "Waqtu: waktu sholat, mutabaah yaumiyah, dan halaqah asinkron",
+      "waktu sholat, jadwal sholat, mutabaah yaumiyah, halaqah online, aplikasi ibadah harian, mode ramadhan, aplikasi muslim tanpa iklan, joyosukmo, waqtu",
+    ogImageAlt: "JoyoSukmo: waktu sholat, mutabaah yaumiyah, dan halaqah asinkron",
   },
   nav: {
     features: "Fitur",
@@ -152,14 +152,14 @@ const id: LandingCopy = {
     target: "Target rilis: sebelum Ramadhan 1448H.",
   },
   stores: {
-    label: "Unduh Waqtu",
+    label: "Unduh JoyoSukmo",
     appStoreKicker: "Unduh di",
     playKicker: "Dapatkan di",
     macKicker: "Unduh di",
-    linkLabel: "Unduh Waqtu di {store}",
+    linkLabel: "Unduh JoyoSukmo di {store}",
   },
   form: {
-    heading: "Dapat kabar saat Waqtu rilis",
+    heading: "Dapat kabar saat JoyoSukmo rilis",
     emailLabel: "Email",
     emailPlaceholder: "nama@email.com",
     platformLabel: "Perangkat (opsional)",
@@ -169,9 +169,9 @@ const id: LandingCopy = {
     cityPlaceholder: "Contoh: Malang",
     submit: "Gabung waitlist",
     submitting: "Mengirim...",
-    fine: "Email hanya dipakai untuk kabar rilis Waqtu. Tidak dijual, dan bisa kamu minta hapus kapan saja.",
+    fine: "Email hanya dipakai untuk kabar rilis JoyoSukmo. Tidak dijual, dan bisa kamu minta hapus kapan saja.",
     successTitle: "Kamu sudah masuk daftar.",
-    successBody: "Kami kirim kabar ke emailmu begitu Waqtu siap dicoba.",
+    successBody: "Kami kirim kabar ke emailmu begitu JoyoSukmo siap dicoba.",
     errors: {
       invalid_email: "Email itu belum valid. Cek lagi penulisannya.",
       invalid_platform: "Pilihan perangkat tidak dikenali. Muat ulang halaman lalu coba lagi.",
@@ -184,7 +184,7 @@ const id: LandingCopy = {
     title: "Halaqah yang tidak minta kamu berangkat.",
     paragraphs: [
       "Halaqah yang baik butuh jadwal yang cocok, tempat yang terjangkau, dan tenaga untuk bertemu orang. Banyak dari kita kehabisan salah satunya, lalu berhenti datang dan merasa bersalah.",
-      "Di Waqtu, halaqah berjalan asinkron. Kamu ikut dari ponsel, di jam yang kamu punya. Tidak ada pertemuan yang harus dikejar, dan tidak ada daftar siapa yang terlambat.",
+      "Di JoyoSukmo, halaqah berjalan asinkron. Kamu ikut dari ponsel, di jam yang kamu punya. Tidak ada pertemuan yang harus dikejar, dan tidak ada daftar siapa yang terlambat.",
     ],
     pull: "Tanpa macet. Tanpa rasa bersalah.",
   },
@@ -224,20 +224,20 @@ const id: LandingCopy = {
   privacy: {
     title: "Lokasimu tidak ke mana-mana. Kodenya bisa kamu baca.",
     paragraphs: [
-      "Waqtu menghitung waktu sholat di perangkatmu, jadi lokasimu tidak dikirim ke server kami. Aplikasinya tidak menampilkan iklan dan tidak memasang pelacak.",
-      "Kode aplikasi terbuka di GitHub dengan lisensi MPL-2.0, dan layanan servernya AGPL-3.0. Nama dan logo Waqtu tetap milik kami, jadi fork memakai merek sendiri.",
+      "JoyoSukmo menghitung waktu sholat di perangkatmu, jadi lokasimu tidak dikirim ke server kami. Aplikasinya tidak menampilkan iklan dan tidak memasang pelacak.",
+      "Kode aplikasi terbuka di GitHub dengan lisensi MPL-2.0, dan layanan servernya AGPL-3.0. Nama dan logo JoyoSukmo tetap milik kami, jadi fork memakai merek sendiri.",
     ],
     github: "Lihat kode di GitHub",
     policy: "Kebijakan privasi",
   },
   mac: {
-    title: "Pakai Mac? Waqtu sudah ada di sana.",
-    body: "Waqtu untuk Mac menaruh hitung mundur sholat di menu bar, memblokir kalender kerjamu saat waktu sholat, dan mengatur status Slack. Coba gratis dulu; Premium ikut dari akun Waqtu-mu.",
-    cta: "Lihat Waqtu untuk Mac (halaman bahasa Inggris)",
+    title: "Pakai Mac? JoyoSukmo sudah ada di sana.",
+    body: "JoyoSukmo untuk Mac menaruh hitung mundur sholat di menu bar, memblokir kalender kerjamu saat waktu sholat, dan mengatur status Slack. Coba gratis dulu; Premium ikut dari akun JoyoSukmo-mu.",
+    cta: "Lihat JoyoSukmo untuk Mac (halaman bahasa Inggris)",
   },
   premium: {
     title: "Inti gratis. Premium untuk yang mau lebih.",
-    body: "Satu langganan Waqtu Premium berlaku di semua perangkat lewat akun Waqtu-mu: iPhone, Android, dan Mac.",
+    body: "Satu langganan JoyoSukmo Premium berlaku di semua perangkat lewat akun JoyoSukmo-mu: iPhone, Android, dan Mac.",
     freeTitle: "Gratis",
     free: [
       "Waktu sholat",
@@ -246,25 +246,25 @@ const id: LandingCopy = {
       "Program halaqah",
       "Hafalan",
     ],
-    premiumTitle: "Waqtu Premium",
+    premiumTitle: "JoyoSukmo Premium",
     price: "Rp 29.000/bulan atau Rp 249.000/tahun",
     premium: ["Sinkron antarperangkat", "Lingkaran: gabung lingkaran halaqah dan berbagi kiriman"],
     appStore: "App Store (iPhone)",
     googlePlay: "Google Play (Android)",
-    note: "Langganan dibeli di App Store atau Google Play, atau di edisi Mac App Store. Situs ini tidak menjual apa pun. Di Mac versi unduhan langsung, masuk dengan akun Waqtu yang berlangganan untuk membuka Premium.",
+    note: "Langganan dibeli di App Store atau Google Play, atau di edisi Mac App Store. Situs ini tidak menjual apa pun. Di Mac versi unduhan langsung, masuk dengan akun JoyoSukmo yang berlangganan untuk membuka Premium.",
   },
   faq: {
     heading: "Pertanyaan yang sering muncul",
     items: [
       {
-        question: "Kapan Waqtu rilis di iOS dan Android?",
+        question: "Kapan JoyoSukmo rilis di iOS dan Android?",
         answer:
           "Targetnya sebelum Ramadhan 1448H, perkiraan {date}. Peserta waitlist kami kabari lewat email begitu aplikasinya bisa dicoba.",
       },
       {
         question: "Berapa harganya?",
         answer:
-          "Waktu sholat, mutabaah di perangkat, dasar-dasar Ramadhan, program halaqah, dan hafalan gratis. Waqtu Premium (sinkron antarperangkat dan Lingkaran) Rp 29.000/bulan atau Rp 249.000/tahun, dibeli di App Store, Google Play, atau edisi Mac App Store. Satu langganan berlaku di semua perangkat lewat akun Waqtu-mu.",
+          "Waktu sholat, mutabaah di perangkat, dasar-dasar Ramadhan, program halaqah, dan hafalan gratis. JoyoSukmo Premium (sinkron antarperangkat dan Lingkaran) Rp 29.000/bulan atau Rp 249.000/tahun, dibeli di App Store, Google Play, atau edisi Mac App Store. Satu langganan berlaku di semua perangkat lewat akun JoyoSukmo-mu.",
       },
       {
         question: "Apa itu halaqah asinkron?",
@@ -291,7 +291,7 @@ const id: LandingCopy = {
         answer: `Kami simpan emailmu, plus perangkat dan kota kalau kamu mengisinya, hanya untuk mengabari rilis. Tidak dijual dan tidak dibagikan. Minta hapus kapan saja lewat ${SUPPORT_EMAIL}.`,
       },
       {
-        question: "Apa bedanya dengan Waqtu untuk Mac?",
+        question: "Apa bedanya dengan JoyoSukmo untuk Mac?",
         answer:
           "Versi Mac sudah tersedia dan berfokus pada menu bar dan kalender kerja. Versi iOS dan Android berfokus pada waktu sholat, mutabaah, dan halaqah.",
       },
@@ -299,7 +299,7 @@ const id: LandingCopy = {
   },
   closing: {
     title: "Masuk daftar sebelum Ramadhan.",
-    body: "Satu email kamu, dan kami kabari saat Waqtu siap dicoba.",
+    body: "Satu email kamu, dan kami kabari saat JoyoSukmo siap dicoba.",
   },
   footer: {
     blog: "Blog (bahasa Inggris)",
@@ -309,7 +309,7 @@ const id: LandingCopy = {
     terms: "Ketentuan",
     support: "Kontak",
     github: "GitHub",
-    note: "Waktu sholat, mutabaah, dan halaqah. Privasi dulu, kode terbuka.",
+    note: "Waktu sholat, mutabaah, dan halaqah. Privasi dulu, kode terbuka. Dulu bernama Waqtu; kini bagian dari keluarga Joyo bersama JoyoRogo, JoyoArto, dan JoyoFit.",
   },
   schema: {
     appDescription:
@@ -321,12 +321,12 @@ const en: LandingCopy = {
   htmlLang: "en",
   path: "/en/",
   meta: {
-    title: "Waqtu: halaqah without the commute, prayer times, daily mutabaah",
+    title: "JoyoSukmo: halaqah without the commute, prayer times, daily mutabaah",
     description:
-      "Waqtu for iOS, Android and Mac: prayer times, mutabaah yaumiyah and asynchronous halaqah for busy Muslims and anyone who prefers worship without the crowd. Privacy first, open source. Join the waitlist before Ramadhan 1448H.",
+      "JoyoSukmo for iOS, Android and Mac: prayer times, mutabaah yaumiyah and asynchronous halaqah for busy Muslims and anyone who prefers worship without the crowd. Privacy first, open source. Join the waitlist before Ramadhan 1448H.",
     keywords:
-      "prayer times app, mutabaah yaumiyah, online halaqah, daily worship tracker, ramadan mode, muslim app without ads, open source prayer app, waqtu",
-    ogImageAlt: "Waqtu: prayer times, mutabaah yaumiyah and asynchronous halaqah",
+      "prayer times app, mutabaah yaumiyah, online halaqah, daily worship tracker, ramadan mode, muslim app without ads, open source prayer app, joyosukmo, waqtu",
+    ogImageAlt: "JoyoSukmo: prayer times, mutabaah yaumiyah and asynchronous halaqah",
   },
   nav: {
     features: "Features",
@@ -349,14 +349,14 @@ const en: LandingCopy = {
     target: "Target release: before Ramadhan 1448H.",
   },
   stores: {
-    label: "Get Waqtu",
+    label: "Get JoyoSukmo",
     appStoreKicker: "Download on the",
     playKicker: "Get it on",
     macKicker: "Download on the",
-    linkLabel: "Get Waqtu on {store}",
+    linkLabel: "Get JoyoSukmo on {store}",
   },
   form: {
-    heading: "Hear when Waqtu launches",
+    heading: "Hear when JoyoSukmo launches",
     emailLabel: "Email",
     emailPlaceholder: "name@email.com",
     platformLabel: "Device (optional)",
@@ -366,9 +366,9 @@ const en: LandingCopy = {
     cityPlaceholder: "e.g. Malang",
     submit: "Join the waitlist",
     submitting: "Sending...",
-    fine: "We use your email only to tell you about the Waqtu release. It is never sold, and you can ask us to delete it any time.",
+    fine: "We use your email only to tell you about the JoyoSukmo release. It is never sold, and you can ask us to delete it any time.",
     successTitle: "You are on the list.",
-    successBody: "We will email you as soon as Waqtu is ready to try.",
+    successBody: "We will email you as soon as JoyoSukmo is ready to try.",
     errors: {
       invalid_email: "That email does not look valid. Check the spelling.",
       invalid_platform: "That device option is not recognised. Reload the page and try again.",
@@ -381,7 +381,7 @@ const en: LandingCopy = {
     title: "A halaqah that does not ask you to travel.",
     paragraphs: [
       "A good halaqah needs a workable schedule, a reachable place, and the energy to meet people. Many of us run out of one of those, stop showing up, and feel guilty about it.",
-      "In Waqtu, halaqah is asynchronous. You join from your phone, at the hours you have. There is no meeting to chase and no list of who was late.",
+      "In JoyoSukmo, halaqah is asynchronous. You join from your phone, at the hours you have. There is no meeting to chase and no list of who was late.",
     ],
     pull: "No commute. No guilt.",
   },
@@ -421,20 +421,20 @@ const en: LandingCopy = {
   privacy: {
     title: "Your location goes nowhere. You can read the code.",
     paragraphs: [
-      "Waqtu calculates prayer times on your device, so your location is not sent to our servers. The app shows no ads and installs no trackers.",
-      "The app code is open on GitHub under MPL-2.0, and the server services are AGPL-3.0. The Waqtu name and logo stay ours, so forks use their own branding.",
+      "JoyoSukmo calculates prayer times on your device, so your location is not sent to our servers. The app shows no ads and installs no trackers.",
+      "The app code is open on GitHub under MPL-2.0, and the server services are AGPL-3.0. The JoyoSukmo name and logo stay ours, so forks use their own branding.",
     ],
     github: "View the code on GitHub",
     policy: "Privacy policy",
   },
   mac: {
-    title: "On a Mac? Waqtu is already there.",
-    body: "Waqtu for Mac puts the prayer countdown in your menu bar, blocks your work calendar during salah, and sets your Slack status. Try it free; Premium comes with your Waqtu account.",
-    cta: "See Waqtu for Mac",
+    title: "On a Mac? JoyoSukmo is already there.",
+    body: "JoyoSukmo for Mac puts the prayer countdown in your menu bar, blocks your work calendar during salah, and sets your Slack status. Try it free; Premium comes with your JoyoSukmo account.",
+    cta: "See JoyoSukmo for Mac",
   },
   premium: {
     title: "Free at the core. Premium if you want more.",
-    body: "One Waqtu Premium subscription works on every device through your Waqtu account: iPhone, Android and Mac.",
+    body: "One JoyoSukmo Premium subscription works on every device through your JoyoSukmo account: iPhone, Android and Mac.",
     freeTitle: "Free",
     free: [
       "Prayer times",
@@ -443,25 +443,25 @@ const en: LandingCopy = {
       "Halaqah program",
       "Hafalan",
     ],
-    premiumTitle: "Waqtu Premium",
+    premiumTitle: "JoyoSukmo Premium",
     price: "Rp 29.000/month or Rp 249.000/year",
     premium: ["Sync across devices", "Circles: join halaqah circles and post"],
     appStore: "App Store (iPhone)",
     googlePlay: "Google Play (Android)",
-    note: "Subscriptions are bought in the App Store or Google Play, or in the Mac App Store edition. This website does not sell anything. On the direct-download Mac app, sign in with a subscribed Waqtu account to unlock Premium.",
+    note: "Subscriptions are bought in the App Store or Google Play, or in the Mac App Store edition. This website does not sell anything. On the direct-download Mac app, sign in with a subscribed JoyoSukmo account to unlock Premium.",
   },
   faq: {
     heading: "Frequently asked questions",
     items: [
       {
-        question: "When does Waqtu launch on iOS and Android?",
+        question: "When does JoyoSukmo launch on iOS and Android?",
         answer:
           "The target is before Ramadhan 1448H, estimated {date}. We email everyone on the waitlist as soon as the app is ready to try.",
       },
       {
         question: "How much does it cost?",
         answer:
-          "Prayer times, mutabaah on the device, Ramadhan basics, the halaqah program and hafalan are free. Waqtu Premium (sync across devices and Circles) is Rp 29.000/month or Rp 249.000/year, bought in the App Store, Google Play or the Mac App Store edition. One subscription works on every device through your Waqtu account.",
+          "Prayer times, mutabaah on the device, Ramadhan basics, the halaqah program and hafalan are free. JoyoSukmo Premium (sync across devices and Circles) is Rp 29.000/month or Rp 249.000/year, bought in the App Store, Google Play or the Mac App Store edition. One subscription works on every device through your JoyoSukmo account.",
       },
       {
         question: "What is asynchronous halaqah?",
@@ -488,7 +488,7 @@ const en: LandingCopy = {
         answer: `We store your email, plus your device and city if you fill them in, only to tell you about the release. It is not sold or shared. Ask for deletion any time at ${SUPPORT_EMAIL}.`,
       },
       {
-        question: "How is this different from Waqtu for Mac?",
+        question: "How is this different from JoyoSukmo for Mac?",
         answer:
           "The Mac app is available now and focuses on the menu bar and your work calendar. The iOS and Android apps focus on prayer times, mutabaah and halaqah.",
       },
@@ -496,7 +496,7 @@ const en: LandingCopy = {
   },
   closing: {
     title: "Get on the list before Ramadhan.",
-    body: "Leave one email and we will tell you when Waqtu is ready to try.",
+    body: "Leave one email and we will tell you when JoyoSukmo is ready to try.",
   },
   footer: {
     blog: "Blog",
@@ -506,7 +506,7 @@ const en: LandingCopy = {
     terms: "Terms",
     support: "Contact",
     github: "GitHub",
-    note: "Prayer times, mutabaah and halaqah. Privacy first, open source.",
+    note: "Prayer times, mutabaah and halaqah. Privacy first, open source. Formerly Waqtu; now part of the Joyo family with JoyoRogo, JoyoArto and JoyoFit.",
   },
   schema: {
     appDescription:
