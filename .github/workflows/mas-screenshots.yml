@@ -1,7 +1,7 @@
 # Mac App Store screenshots of Waqtu for Mac: an unsigned Debug build of waqtu-mas runs its
 # DEBUG screenshot mode (apps/apple/waqtu/Screenshots/ScreenshotMode.swift) once per language and
 # uploads the PNGs as the `screenshots-mac` artifact:
-#   id-01-…png … id-05-…png, en-01-…png … en-05-…png   2880×1800 store canvases
+#   id-01-…png … id-05-…png, en-01-…png … en-05-…png   2880×1800 store canvases (no prices or "free trial": 2.3.7)
 #   review-premium-id.png, review-premium-en.png       2560×1600 subscription screen for App Review
 # The app sees a fixed moment (12 Feb 2027 17:00 WIB, Ramadan 1448 in Jakarta) through
 # apps/apple/scripts/screenshots/fake-clock.c. No secrets.

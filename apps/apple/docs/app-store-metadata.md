@@ -73,7 +73,12 @@ The app calculates prayer times on-device from location; no login or account is 
 
 ---
 
-## Mac App Store app — `dat.waqtu` (Waqtu for Mac, 6827054953)
+## Mac App Store app — `dat.waqtu` (6827054953)
+
+Store name "Waqtu: Menu Bar Prayer Times" / "Waqtu: Jadwal Sholat Menu Bar". App Review (5.2.5, Dec 2026) refused
+"Waqtu for Mac": no "Mac" in the name. Store screenshots carry no prices and no "free trial" (2.3.7); the Upgrade pane
+is only the subscriptions' App Review screenshot. The MAS entitlements must not set `get-task-allow` at all (2.4.5(i)
+refuses even `false`).
 
 The listing lives in `apps/apple/store/appstore` (`id/` primary, `en/`, `review_notes.txt`) and is pushed with
 `.github/workflows/store-submit.yml` (platform `mac`), together with the screenshots of `mas-screenshots.yml` and the

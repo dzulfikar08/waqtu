@@ -217,7 +217,16 @@ enum ScreenshotMode {
         )
         try write(Canvas.store(caption: caption(4, language), ui: settings, layout: .panel), "\(language.rawValue)-04-settings", in: directory)
 
-        // 5 and App Review: the Upgrade pane (Waqtu Premium), subscriptions, restore, terms and privacy.
+        // 5. The Worship window on the qibla. No Upgrade pane in the store set: App Review (2.3.7) refuses
+        // prices and "free trial" in store screenshots.
+        let ibadahFile = FileManager.default.temporaryDirectory.appendingPathComponent("waqtu-ibadah-store-\(UUID().uuidString).json")
+        let ibadah = IbadahModel(viewModel: model, store: IbadahStore(fileURL: ibadahFile), journal: model.muhasabahCloud.store)
+        seedIbadah(ibadah)
+        ibadah.selectedTool = .qibla
+        let worship = try await capture(IbadahShot(model: ibadah, height: 740))
+        try write(Canvas.store(caption: caption(5, language), ui: worship, layout: .panel), "\(language.rawValue)-05-ibadah", in: directory)
+
+        // App Review only (the subscription's review screenshot): the Upgrade pane with subscriptions, restore, terms and privacy.
         let upgrade = try await capture(
             WindowChrome(title: String(localized: "Upgrade")) {
                 PremiumOfferView(viewModel: model)
@@ -225,7 +234,6 @@ enum ScreenshotMode {
                     .padding(24)
             }
         )
-        try write(Canvas.store(caption: caption(5, language), ui: upgrade, layout: .panel), "\(language.rawValue)-05-premium", in: directory)
         try write(Canvas.review(caption: reviewCaption(language), ui: upgrade), "review-premium-\(language.rawValue)", in: directory)
     }
 
@@ -338,8 +346,8 @@ enum ScreenshotMode {
         case (3, .id): return Caption(title: "Jadwal imsakiyah Ramadan di kotamu", subtitle: "Imsak, berbuka, dan semua waktu sholat sebulan penuh")
         case (4, .en): return Caption(title: "Calculated the way your mosque does", subtitle: "Kemenag RI, Muslim World League, Umm al-Qura and more")
         case (4, .id): return Caption(title: "Sesuai metode perhitungan masjidmu", subtitle: "Kemenag RI, Muslim World League, Umm al-Qura, dan lainnya")
-        case (_, .en): return Caption(title: "One subscription for Mac and iPhone", subtitle: "Waqtu Premium, with sync across your devices")
-        case (_, .id): return Caption(title: "Satu langganan untuk Mac dan iPhone", subtitle: "Waqtu Premium, tersinkron di semua perangkatmu")
+        case (_, .en): return Caption(title: "Qibla, dzikir and du'a in one window", subtitle: "Al-Ma'tsurat, tasbih and a daily muhasabah too")
+        case (_, .id): return Caption(title: "Kiblat, dzikir, dan doa dalam satu jendela", subtitle: "Juga Al-Ma'tsurat, tasbih, dan muhasabah harian")
         }
     }
 
