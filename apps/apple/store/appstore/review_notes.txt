@@ -1,4 +1,4 @@
-Waqtu for Mac is a menu bar app (LSUIElement, no Dock icon). After launch, click the Waqtu icon in the menu bar at the top right of the screen to open it. Waqtu for Mac requires Waqtu Premium: without it, the menu says "Subscribe to Waqtu Premium to use Waqtu, or sign in with a Waqtu account that has it." with an Upgrade button.
+Waqtu (the Mac App Store app) is a menu bar app (LSUIElement, no Dock icon). After launch, click the Waqtu icon in the menu bar at the top right of the screen to open it. It requires Waqtu Premium: without it, the menu says "Subscribe to Waqtu Premium to use Waqtu, or sign in with a Waqtu account that has it." with an Upgrade button.
 
 Demo account (already has Waqtu Premium, so everything unlocks, including Circles and sync): the email and password are in the Sign-In Information. Sign in with them like this:
 1. Click the Waqtu icon in the menu bar, then Upgrade. The "Get Waqtu Premium" window opens with the tabs Upgrade and Account. (Once signed in, the same window is Settings, opened from the Settings button at the bottom of the menu.)
